@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FAU Semiconductor Lab | Equipment Planner</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:#102842;font:16px/1.48 Arial,Helvetica,sans-serif}header{background:#fff;border-bottom:1px solid #dde4ee}.wrap{width:92%;max-width:1230px;margin:auto}header .wrap,.flex,nav,.brand,.tools{display:flex;align-items:center;gap:16px}.flex,header .wrap{justify-content:space-between}.brand{gap:11px;line-height:1.13;font-size:18px;font-weight:bold;letter-spacing:-.45px}.brand small{display:block;font-weight:400;letter-spacing:.1px;margin-top:4px}.mark{background:#092d54;border-radius:11px;padding:8px}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button,.link,select{border:1px solid #cfd9e4;background:white;border-radius:8px;padding:10px 15px;font-size:14px;font-weight:bold}button:hover,.link:hover{background:#e9f4f9}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #e78c28;outline-offset:1px}nav button{border:0;background:transparent;padding:26px 9px 23px;border-radius:0;color:#51647a;border-bottom:3px solid transparent;font-size:15px}nav .on{border-bottom-color:#057495;color:#055f81}.solid{background:#0b3962;color:white;border-color:#0b3962}.solid:hover{background:#18567e}a{color:#046786;text-underline-offset:3px}.hero{background:radial-gradient(ellipse at 78% 55%,#0f4267 0,transparent 51%),#081f3c;color:white;border-radius:18px;position:relative;margin:28px 0 22px;overflow:hidden;isolation:isolate}.copy{padding:36px 0 37px 40px;width:57%}.eyebrow,th{letter-spacing:1.35px;text-transform:uppercase;font-size:12px;font-weight:700}.eyebrow{color:#7de0ed}h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,4.2vw,58px);letter-spacing:-.045em;line-height:1.05;margin:13px 0 15px}.hero p{color:#c8dcf1;max-width:490px;font-size:17px}.hero .foot{color:#a7c5e0;font-size:14px;margin-top:24px}.chip{position:absolute;height:100%;width:48%;top:0;right:0;z-index:-1;mask-image:linear-gradient(90deg,transparent,#000 13%,#000 94%,transparent)}.box,.totals{background:white;border-radius:14px;border:1px solid #dbe3ec}.totals{display:grid;grid-template-columns:1fr 1fr 1fr 1.2fr;padding:22px 0;align-items:center}.totals>div{padding:0 27px;border-right:1px solid #dfe6ee}.totals>div:last-child{border:none}.number{font-size:clamp(21px,2.3vw,32px);font-weight:bold;letter-spacing:-1.2px;line-height:1.26;margin-top:4px}.muted,small,footer{color:#52667c;font-size:14px}.good{color:#007462}.bad{color:#ac3232}.bar{height:10px;background:#e4ebf3;border-radius:8px;overflow:hidden;margin:10px 0 5px}.bar i{height:100%;display:block;background:#068b96}.section{margin:32px 0 17px;flex-wrap:wrap}h2{font-size:26px;letter-spacing:-.85px}h3{font-size:19px;letter-spacing:-.35px}input{padding:10px;border:1px solid #cfdae5;background:#fff;border-radius:7px;font-size:15px;max-width:100%}input[type=search]{width:235px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{display:flex;flex-direction:column;overflow:hidden}.cap{padding:19px 19px 15px;border-bottom:1px solid #e4e9ef;background:linear-gradient(120deg,var(--light),white)}.cat{color:var(--accent);display:flex;align-items:center;gap:9px;font-weight:bold;font-size:17px;letter-spacing:-.35px}.cat svg{width:25px;flex-shrink:0}.cap p{min-height:45px;margin:8px 0 10px}.cap strong{font-size:21px;letter-spacing:-.6px}.item{display:flex;justify-content:space-between;text-align:left;align-items:center;gap:10px;width:100%;border:0;padding:15px 18px;border-radius:0;border-bottom:1px solid #e4e9ef;font-size:15px}.item:last-child{border-bottom:0}.item small{display:block;font-size:13px;font-weight:400;margin-top:4px}.item span:last-child{text-align:right;white-space:nowrap}.item:hover b{text-decoration:underline}.item .muted{font-size:13px}.tag{display:inline-block;padding:3px 8px;border-radius:5px;font-size:12px;font-weight:bold;color:#89480c;background:#fff1dd}.Listed{color:#056554;background:#def6ed}.edited{background:#ebeeff;color:#424f91}.note{padding:18px 21px;background:#e5eff8;border-radius:10px;margin:18px 0;font-size:15px}.tools{gap:9px;flex-wrap:wrap}.link{text-decoration:none;display:inline-block}.pad{padding:23px}.pad p,.pad li{margin:7px 0 15px;line-height:1.55}.pad h3{margin-top:20px}.pad h3:first-child{margin-top:0}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{padding:12px 16px;border-bottom:1px solid #e1e7ed}th{background:#eaf0f7;color:#475d74}td input{width:125px;text-align:right}td .qty{width:72px}td:nth-child(n+3),th:nth-child(n+3){text-align:right}.bare{border:0;color:#03678c;padding:5px 0;font-size:15px}.bare:hover{text-decoration:underline}.sub{font-weight:bold;background:#f2f7fa}dialog{border:0;border-radius:15px;width:min(610px,96%);max-height:92dvh;padding:0;color:inherit}dialog::backdrop{background:#081c35aa}.dialoghead{background:#eef5fb;padding:18px 23px}.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.two .box{margin-top:16px}.close{align-self:start;font-size:18px;padding:3px 12px}footer{padding:23px 0 35px;margin-top:30px;border-top:1px solid #d4dfeb}footer a{display:inline-block;margin-right:12px}.entry{margin-bottom:19px;font-size:15px}select{appearance:none;padding-right:32px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%23456789' fill='none' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 10px center}
+@media(max-width:1000px){.cards{grid-template-columns:1fr 1fr}.totals>div{padding:0 16px}.copy{padding-left:27px}.brand{font-size:16px}nav{gap:4px}.item{font-size:14px}.hero p{font-size:16px}}
+@media(max-width:790px){header .wrap{flex-wrap:wrap;gap:5px;padding-top:13px}nav{order:3;width:100%;justify-content:space-around}nav button{padding:12px 4px}.totals{grid-template-columns:1fr 1fr;row-gap:20px}.totals>div:nth-child(2){border:none}.hero{margin:16px 0}.copy{width:100%;padding:23px 23px 0}.chip{position:relative;display:block;width:100%;height:192px;margin:4px 0}.hero .foot{margin-top:12px}.cards,.two{grid-template-columns:1fr}.cap p{min-height:0}.section{margin-top:23px}.pad{padding:17px}.section input{width:100%}.number{font-size:22px}.brand small{font-size:12px}.brand{font-size:16px}.solid{padding:10px}.wrap{width:94%}.item{font-size:15px}.mark{padding:5px}.hero h1{font-size:36px}.totals .muted{font-size:13px}.totals>div{padding:0 12px}}
+@media(max-width:395px){.number{font-size:19px}.brand{font-size:14px}.brand small{font-size:12px}.item{padding:13px}.solid{font-size:13px}.hero h1{font-size:32px}.cat{font-size:16px}}
+</style></head>
+<body>
+<header><div class="wrap"><div class="brand"><svg width="39" height="39" viewBox="0 0 24 24" class="mark" stroke="#8ae6f4" stroke-width="1.6" fill="none" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 0v4m4-4v4m4-4v4M8 20v4m4-4v4m4-4v4M0 8h4m-4 4h4m-4 4h4M20 8h4m-4 4h4m-4 4h4"/><rect x="8" y="8" width="8" height="8" fill="#8ae6f4"/></svg><div>Chip Design Hub<small>Florida Atlantic University</small></div></div><nav><button data-tab="lab">Virtual lab</button><button data-tab="budget">Budget</button><button data-tab="buy">Purchasing</button></nav><button class="solid" id="export">Export CSV</button></div></header>
+<main class="wrap"><section class="hero" id="hero"><div class="copy"><div class="eyebrow">Phase 1 &nbsp; / &nbsp; Equipment proposal</div><h1>Virtual<br>semiconductor lab</h1><p>Explore the machines that turn individual chips into a working package and test the finished assembly.</p><div class="foot">NIST award 60NANB26D120 &nbsp; · &nbsp; Sep 2026 – Aug 2027</div></div><svg class="chip" viewBox="0 0 560 330" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+ <linearGradient id="plate" x2="1" y2=".85"><stop stop-color="#308cb2"/><stop offset=".55" stop-color="#11517d"/><stop offset="1" stop-color="#103758"/></linearGradient>
+ <linearGradient id="edge"><stop stop-color="#30b9c5"/><stop offset=".5" stop-color="#06547f"/><stop offset="1" stop-color="#062542"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#fdab53"/><stop offset=".5" stop-color="#ffe39b"/><stop offset="1" stop-color="#ec8936"/></linearGradient>
+ <linearGradient id="die" x2=".8" y2="1"><stop stop-color="#061934"/><stop offset=".5" stop-color="#173560"/><stop offset="1" stop-color="#112644"/></linearGradient>
+ <pattern id="circuit" width="20" height="16" patternUnits="userSpaceOnUse"><path fill="none" stroke="#60c7ef" stroke-width=".7" d="M1 1H19V15H1Z M3 3h10v10H3Z M15 4v7M5 5h6v6H5Z"/></pattern>
+ <pattern id="grid" patternUnits="userSpaceOnUse" width="26" height="26"><path d="M0 26V0H26" stroke="#4ca3cd" opacity=".45" fill="none"/></pattern></defs>
+ <g transform="translate(280,187) matrix(.94 .47 -.94 .47 0 0)"><rect x="-435" y="-435" width="870" height="870" fill="url(#grid)"/><g transform="rotate(0)"><path d="M-84 80V168l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-84" cy="168" r="2.1" fill="#76d5e4"/><path d="M-70 80V132l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-70" cy="132" r="2.1" fill="#76d5e4"/><path d="M-56 80V141l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-56" cy="141" r="2.1" fill="#76d5e4"/><path d="M-42 80V150l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-42" cy="150" r="2.1" fill="#76d5e4"/><path d="M-28 80V159l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-28" cy="159" r="2.1" fill="#76d5e4"/><path d="M-14 80V168l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-14" cy="168" r="2.1" fill="#76d5e4"/><path d="M0 80V132l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="0" cy="132" r="2.1" fill="#76d5e4"/><path d="M14 80V141l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="14" cy="141" r="2.1" fill="#76d5e4"/><path d="M28 80V150l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="28" cy="150" r="2.1" fill="#76d5e4"/><path d="M42 80V159l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="42" cy="159" r="2.1" fill="#76d5e4"/><path d="M56 80V168l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="56" cy="168" r="2.1" fill="#76d5e4"/><path d="M70 80V132l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="70" cy="132" r="2.1" fill="#76d5e4"/><path d="M84 80V141l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="84" cy="141" r="2.1" fill="#76d5e4"/></g><g transform="rotate(90)"><path d="M-84 80V168l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-84" cy="168" r="2.1" fill="#76d5e4"/><path d="M-70 80V132l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-70" cy="132" r="2.1" fill="#76d5e4"/><path d="M-56 80V141l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-56" cy="141" r="2.1" fill="#76d5e4"/><path d="M-42 80V150l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-42" cy="150" r="2.1" fill="#76d5e4"/><path d="M-28 80V159l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-28" cy="159" r="2.1" fill="#76d5e4"/><path d="M-14 80V168l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-14" cy="168" r="2.1" fill="#76d5e4"/><path d="M0 80V132l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="0" cy="132" r="2.1" fill="#76d5e4"/><path d="M14 80V141l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="14" cy="141" r="2.1" fill="#76d5e4"/><path d="M28 80V150l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="28" cy="150" r="2.1" fill="#76d5e4"/><path d="M42 80V159l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="42" cy="159" r="2.1" fill="#76d5e4"/><path d="M56 80V168l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="56" cy="168" r="2.1" fill="#76d5e4"/><path d="M70 80V132l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="70" cy="132" r="2.1" fill="#76d5e4"/><path d="M84 80V141l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="84" cy="141" r="2.1" fill="#76d5e4"/></g><g transform="rotate(180)"><path d="M-84 80V168l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-84" cy="168" r="2.1" fill="#76d5e4"/><path d="M-70 80V132l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-70" cy="132" r="2.1" fill="#76d5e4"/><path d="M-56 80V141l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-56" cy="141" r="2.1" fill="#76d5e4"/><path d="M-42 80V150l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-42" cy="150" r="2.1" fill="#76d5e4"/><path d="M-28 80V159l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-28" cy="159" r="2.1" fill="#76d5e4"/><path d="M-14 80V168l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-14" cy="168" r="2.1" fill="#76d5e4"/><path d="M0 80V132l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="0" cy="132" r="2.1" fill="#76d5e4"/><path d="M14 80V141l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="14" cy="141" r="2.1" fill="#76d5e4"/><path d="M28 80V150l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="28" cy="150" r="2.1" fill="#76d5e4"/><path d="M42 80V159l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="42" cy="159" r="2.1" fill="#76d5e4"/><path d="M56 80V168l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="56" cy="168" r="2.1" fill="#76d5e4"/><path d="M70 80V132l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="70" cy="132" r="2.1" fill="#76d5e4"/><path d="M84 80V141l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="84" cy="141" r="2.1" fill="#76d5e4"/></g><g transform="rotate(270)"><path d="M-84 80V168l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-84" cy="168" r="2.1" fill="#76d5e4"/><path d="M-70 80V132l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-70" cy="132" r="2.1" fill="#76d5e4"/><path d="M-56 80V141l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-56" cy="141" r="2.1" fill="#76d5e4"/><path d="M-42 80V150l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-42" cy="150" r="2.1" fill="#76d5e4"/><path d="M-28 80V159l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-28" cy="159" r="2.1" fill="#76d5e4"/><path d="M-14 80V168l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="-14" cy="168" r="2.1" fill="#76d5e4"/><path d="M0 80V132l-18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="0" cy="132" r="2.1" fill="#76d5e4"/><path d="M14 80V141l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="14" cy="141" r="2.1" fill="#76d5e4"/><path d="M28 80V150l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="28" cy="150" r="2.1" fill="#76d5e4"/><path d="M42 80V159l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="42" cy="159" r="2.1" fill="#76d5e4"/><path d="M56 80V168l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="56" cy="168" r="2.1" fill="#76d5e4"/><path d="M70 80V132l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="70" cy="132" r="2.1" fill="#76d5e4"/><path d="M84 80V141l18 18v75" stroke="#42b9db" stroke-width="1.25" opacity=".43" fill="none"/><circle cx="84" cy="141" r="2.1" fill="#76d5e4"/></g></g><g transform="translate(280,192)"><path d="M-206.79999999999998 0.0v13l206.79999999999998 103.39999999999999l206.79999999999998 -103.39999999999999v-13l-206.79999999999998 103.39999999999999Z" fill="url(#edge)" stroke="#59d9ea" stroke-width=".8"/><g transform="matrix(.94 .47 -.94 .47 0 0) translate(-110.0 -110.0)"><rect width="220" height="220" rx="3" stroke="#84eeff" stroke-width="1.6" fill="url(#plate)"/><rect x="6" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="20" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="34" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="48" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="62" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="76" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="90" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="104" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="118" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="132" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="146" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="160" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="174" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="188" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="202" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="20" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="20" y="202" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="34" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="34" y="202" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="48" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="48" y="202" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="62" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="62" y="202" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="76" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="76" y="202" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="90" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="90" y="202" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="104" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="104" y="202" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="118" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="118" y="202" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="132" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="132" y="202" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="146" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="146" y="202" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="160" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="160" y="202" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="174" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="174" y="202" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="188" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="188" y="202" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="202" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="202" y="20" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="202" y="34" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="202" y="48" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="202" y="62" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="202" y="76" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="202" y="90" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="202" y="104" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="202" y="118" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="202" y="132" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="202" y="146" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="202" y="160" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="202" y="174" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="202" y="188" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="202" y="202" width="7" height="7" rx="1.5" fill="url(#gold)"/></g></g><g transform="translate(280,146)"><path d="M-161.67999999999998 0.0v9l161.67999999999998 80.83999999999999l161.67999999999998 -80.83999999999999v-9l-161.67999999999998 80.83999999999999Z" fill="url(#edge)" stroke="#59d9ea" stroke-width=".8"/><g transform="matrix(.94 .47 -.94 .47 0 0) translate(-86.0 -86.0)"><rect width="172" height="172" rx="3" stroke="#84eeff" stroke-width="1.6" fill="url(#plate)"/><rect x="6" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="20" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="34" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="48" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="62" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="76" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="90" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="104" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="118" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="132" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="146" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="6" y="160" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="20" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="20" y="146" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="20" y="160" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="34" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="34" y="146" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="34" y="160" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="48" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="48" y="146" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="48" y="160" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="62" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="62" y="146" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="62" y="160" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="76" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="76" y="146" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="76" y="160" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="90" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="90" y="146" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="90" y="160" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="104" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="104" y="146" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="104" y="160" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="118" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="118" y="146" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="118" y="160" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="132" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="132" y="146" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="132" y="160" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="146" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="146" y="20" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="146" y="34" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="146" y="48" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="146" y="62" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="146" y="76" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="146" y="90" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="146" y="104" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="146" y="118" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="146" y="132" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="146" y="146" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="146" y="160" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="160" y="6" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="160" y="20" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="160" y="34" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="160" y="48" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="160" y="62" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="160" y="76" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="160" y="90" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="160" y="104" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="160" y="118" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="160" y="132" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="160" y="146" width="7" height="7" rx="1.5" fill="url(#gold)"/><rect x="160" y="160" width="7" height="7" rx="1.5" fill="url(#gold)"/></g></g><g transform="translate(242,76)"><path d="M-86.47999999999999 4.699999999999999v15l77.08 38.54l95.88 -47.94v-15l-95.88 47.94Z" fill="url(#edge)" stroke="#59d9ea" stroke-width=".8"/><g transform="matrix(.94 .47 -.94 .47 0 0) translate(-41.0 -51.0)"><rect width="82" height="102" rx="3" stroke="#84eeff" stroke-width="1.6" fill="url(#die)"/><rect x="4" y="4" width="74" height="94" fill="url(#circuit)"/></g></g><g transform="translate(324,117)"><path d="M-78.02 8.93v15l60.16 30.08l95.88 -47.94v-15l-95.88 47.94Z" fill="url(#edge)" stroke="#59d9ea" stroke-width=".8"/><g transform="matrix(.94 .47 -.94 .47 0 0) translate(-32.0 -51.0)"><rect width="64" height="102" rx="3" stroke="#84eeff" stroke-width="1.6" fill="url(#die)"/><rect x="4" y="4" width="56" height="94" fill="url(#circuit)"/></g></g><g fill="none" stroke="#84e7fb" stroke-width="1.25"><path d="M226 61H135l-25 -25H45M420 155l42 -42h55M351 254l47 34h78"/></g><g fill="#ffc876"><circle cx="226" cy="61" r="4"/><circle cx="423" cy="154" r="4"/><circle cx="351" cy="254" r="4"/></g><g fill="#ccf4ff" font-family="monospace" font-size="13" letter-spacing="1.4"><text x="45" y="28">DIES</text><text x="430" y="102">INTERPOSER</text><text x="398" y="307">SUBSTRATE</text></g></svg></section>
+<section class="totals" id="totals" aria-live="polite"></section>
+<div id="view"></div>
+<footer><p>Independent planning proposal &nbsp;·&nbsp; December 16, 2026 &nbsp;·&nbsp; USD &nbsp;·&nbsp; Subject to FAU review. No supplier quotes or orders.</p><p id="sources"></p></footer></main>
+<dialog id="detail" aria-labelledby="machine"></dialog>
+<script>
+const {data,src}={
+  "data": [
+    {
+      "id": "P1",
+      "name": "Wedge wire bonder",
+      "model": "West Bond 7476E",
+      "vendor": "West Bond",
+      "qty": 1,
+      "cost": 28000,
+      "kind": "Estimate",
+      "url": "https://westbond.com/wp-content/uploads/2023/09/7476E-Specifications.pdf#page=1",
+      "ref": "https://quantumlight.technology/equipment/wire-bonder",
+      "basis": "QLT estimates $20,000–$28,000 new. Use the upper end until West Bond confirms tooling. Sales • 714-978-1551.",
+      "why": "Connect exposed chip pads to a carrier with fine wire. This gives each team a visible interconnect to inspect and measure.",
+      "student": "Submit a bond map, loop photos and a continuity table for a practice die.",
+      "fau": "Share one supervised station across design courses and prototype projects.",
+      "acceptance": "Specify pad finish, wire, wedge, fixture, optics and workholder. Demonstrate a complete bond map and continuity on FAU samples.",
+      "capacity": "One supervised station. Use practice dies with compatible pads."
+    },
+    {
+      "id": "P2",
+      "name": "Plasma cleaner",
+      "model": "Harrick PDC-32G",
+      "vendor": "Harrick Plasma",
+      "qty": 1,
+      "cost": 10000,
+      "kind": "Allowance",
+      "url": "https://harrickplasma.com/plasma-cleaners/basic-plasma-cleaner/",
+      "ref": "",
+      "basis": "Planning allowance for the cleaner, dedicated pump and connections. Harrick requires a pump and supplies pricing by request.",
+      "why": "Prepare small samples before bonding when the material allows it. Compare surface preparation against an untreated control.",
+      "student": "Compare pull results across matched samples and record failures.",
+      "fau": "Investigate whether surface preparation explains differences in bond strength.",
+      "acceptance": "Confirm chamber fit, pump, gas compatibility and exhaust with campus safety staff. Demonstrate repeatable treatment on matched coupons.",
+      "capacity": "Defer if equivalent campus access exists. Validate the process on the actual material."
+    },
+    {
+      "id": "P3",
+      "name": "Vacuum curing oven",
+      "model": "Across International AT09-316L-UL",
+      "vendor": "Across International",
+      "qty": 1,
+      "cost": 1990,
+      "kind": "Listed",
+      "url": "https://www.acrossinternational.com/shop-product-by-categories/250c-ul-certified-0-9-cf-vacuum-oven-5-sided-heat-110v-60hz.html",
+      "ref": "",
+      "basis": "Base oven only. Vacuum setup, calibration and freight are separate options.",
+      "why": "Cure compatible adhesive on small assemblies under a recorded thermal schedule.",
+      "student": "Turn a temperature log and inspection photos into a cure record.",
+      "fau": "Standardize attachment studies across different student cohorts.",
+      "acceptance": "Check materials and venting with campus safety staff. Price the pump separately. Verify temperature uniformity with a representative load.",
+      "capacity": "One shared batch oven. Confirm cure chemistry and independent vacuum supply."
+    },
+    {
+      "id": "I1",
+      "name": "Flip-chip die bonder",
+      "model": "Finetech FINEPLACER lambda 2",
+      "vendor": "Finetech",
+      "qty": 1,
+      "cost": 450000,
+      "kind": "Estimate",
+      "url": "https://finetech.de/products/fineplacer-lambda-2/",
+      "ref": "https://www.procure.stateuniv.state.il.us/viewNotice.cfm?backCT=7&i=UIUC&p=1JNM24185142635",
+      "basis": "Illinois reported $451,473.25 for an advanced bonder in 2024. This benchmark covers a similar function. The exact options are unknown.",
+      "why": "Align separate dies on one carrier. Optical alignment and controlled attachment let FAU test multi-die layouts beyond normal board assembly.",
+      "student": "Measure placement offsets for two dummy dies and compare alignment against the layout.",
+      "fau": "Prototype sensor and readout combinations in one package and collect placement data for research.",
+      "acceptance": "Request matched optics, heated stage, tools, software and placement logs. Run repeated placements on FAU coupons against pre-agreed alignment and yield limits.",
+      "capacity": "One shared research system. Confirm minimum pitch and accuracy before specifying options."
+    },
+    {
+      "id": "I2",
+      "name": "Precision dispenser",
+      "model": "Nordson EFD Ultimus I • 7012584",
+      "vendor": "TEquipment",
+      "qty": 1,
+      "cost": 4377.25,
+      "kind": "Listed",
+      "url": "https://www.tequipment.net/Nordson-EFD/7012584/Metered-Dispensers/?b=y&v=611091",
+      "ref": "",
+      "basis": "Calibrated 7012584 listing. Verify air supply, tips, barrels and adhesive compatibility.",
+      "why": "Meter adhesive or underfill on the carrier so teams can compare how deposit size affects assembly.",
+      "student": "Measure dot area on practice substrates and report the spread.",
+      "fau": "Reduce manual variation between integration trials and document material use.",
+      "acceptance": "Request the correct pressure range, regulator and starter kit. Compare repeat deposits against an agreed size tolerance.",
+      "capacity": "One dispensing bench. Check whether the die bonder already includes this function."
+    },
+    {
+      "id": "I3",
+      "name": "Digital stereo microscope",
+      "model": "AmScope SM-3T-144-5M3-B",
+      "vendor": "AmScope",
+      "qty": 4,
+      "cost": 916.99,
+      "kind": "Listed",
+      "url": "https://amscope.com/products/sm-3t-144-5m3-b",
+      "ref": "",
+      "basis": "Displayed sale price for the 7–45× system with 5 MP camera. Recheck before ordering.",
+      "why": "Inspect visible pad alignment, wire loops and adhesive spread. Hidden joints need a separate inspection method.",
+      "student": "Annotate before-and-after images and classify visible defects.",
+      "fau": "Run four inspection teams in parallel and build a shared teaching image set.",
+      "acceptance": "Check working distance, camera software and calibration reference. Demonstrate image capture with a scale on the proposed carrier.",
+      "capacity": "Four pairs can inspect at once. These scopes cannot verify submicron placement or buried joints."
+    },
+    {
+      "id": "T1",
+      "name": "Manual probe station",
+      "model": "Signatone S-1160 series",
+      "vendor": "Signatone",
+      "qty": 1,
+      "cost": 125000,
+      "kind": "Estimate",
+      "url": "https://signatone.com/products/s-1160",
+      "ref": "https://govtribe.com/award/federal-contract-award/purchase-order-1333nd26pnb680449",
+      "basis": "A 2026 NIST manual station order to Lucas Signatone totaled $123,520. The exact model and options may differ.",
+      "why": "Contact small pads before packaging so teams can compare the same device after assembly.",
+      "student": "Record a pad map and repeat a current–voltage sweep after lifting and landing the probes.",
+      "fau": "Separate incoming die defects from changes introduced during packaging.",
+      "acceptance": "Require appropriate chuck, small-die fixture, positioners, optics, shielding and cables. Demonstrate repeatable contact on FAU pad sizes.",
+      "capacity": "One shared pre-bond station. Check campus equipment and actual sample format first."
+    },
+    {
+      "id": "T2",
+      "name": "Source measure unit",
+      "model": "Keithley 2450",
+      "vendor": "TEquipment",
+      "qty": 4,
+      "cost": 8100,
+      "kind": "Listed",
+      "url": "https://www.tequipment.net/Keithley/power-supplies/",
+      "ref": "",
+      "basis": "Standard front-panel 2450 listing. Confirm current pricing and include compatible leads in the quote.",
+      "why": "Source voltage or current and measure the response. Pair one unit with the probe station or use all four on accessible packaged samples.",
+      "student": "Overlay before-and-after current–voltage curves and identify outliers.",
+      "fau": "Support four parallel single-channel benches and reusable automated measurements.",
+      "acceptance": "Confirm leads, software and calibration. Export a sweep on a known reference and verify readings against agreed limits.",
+      "capacity": "Four single-channel stations or two paired setups. Only one bare-die prober is budgeted."
+    },
+    {
+      "id": "T3",
+      "name": "Pull and shear tester",
+      "model": "Nordson DAGE 4000Plus",
+      "vendor": "Nordson",
+      "qty": 1,
+      "cost": 90000,
+      "kind": "Estimate",
+      "url": "https://www.nordson.com/products/test-and-inspection-products/dage-4000plus-bondtester",
+      "ref": "https://govtribe.com/award/federal-contract-award/purchase-order-1333nd26pnb030070",
+      "basis": "NIST awarded $85,875 for a V-Tek bond tester in 2026. The Nordson candidate needs a separate quote for both test modes.",
+      "why": "Measure the force needed to break a wire bond or dislodge a die on sacrificial samples.",
+      "student": "Plot force distributions and classify the location of each failure.",
+      "fau": "Compare bonding processes with numerical evidence and retain traceable failure records.",
+      "acceptance": "Include low-force cartridges, hooks, shear tools and fixtures. Witness both tests with calibration records and raw data export.",
+      "capacity": "One shared destructive-test system. Reserve separate samples for electrical testing."
+    },
+    {
+      "id": "T4",
+      "name": "Benchtop LCR meter",
+      "model": "B&K Precision 891",
+      "vendor": "TEquipment",
+      "qty": 2,
+      "cost": 2035,
+      "kind": "Listed",
+      "url": "https://www.tequipment.net/BK/891/LCR-Meters/?v=7388",
+      "ref": "",
+      "basis": "300 kHz bench instrument listing. Price fixtures and calibration standards separately.",
+      "why": "Measure inductance, capacitance and resistance on accessible test structures within the meter bandwidth.",
+      "student": "Compare two carrier layouts after fixture compensation and explain the difference.",
+      "fau": "Teach how package geometry affects low-frequency electrical behavior.",
+      "acceptance": "Specify suitable fixtures and standards. Demonstrate open and short correction and repeat measurements on a reference.",
+      "capacity": "Two teams rotate through passive tests. High-frequency characterization would need other instruments."
+    },
+    {
+      "id": "T5",
+      "name": "Temperature chamber",
+      "model": "TestEquity TE-107",
+      "vendor": "TestEquity",
+      "qty": 1,
+      "cost": 13745,
+      "kind": "Listed",
+      "url": "https://www.testequity.com/product/16909-1-TE-107",
+      "ref": "",
+      "basis": "Temperature-only chamber. The listing requires freight. Confirm delivery and logging options.",
+      "why": "Expose packaged samples to controlled temperature changes and measure drift after exposure.",
+      "student": "Graph resistance change against cycle count with an untreated control.",
+      "fau": "Screen prototypes for thermal sensitivity before commissioning external qualification work.",
+      "acceptance": "Confirm chamber volume, feedthroughs, logger and freight. Demonstrate a programmed profile with a loaded reference sensor.",
+      "capacity": "One batch chamber. Classroom screening alone cannot certify package reliability."
+    }
+  ],
+  "src": {
+    "award": "https://www.usaspending.gov/award/ASST_NON_60NANB26D120_013",
+    "fau": "https://www.fau.edu/newsdesk/articles/federal-funding-announcement.php",
+    "fab": "https://www.fau.edu/engineering/resources/labs/fablab/",
+    "buy": "https://www.fau.edu/administration/procurement/",
+    "alt": "https://www.governmentcontracts.us/government-contracts/opportunity-details/44683868220900159.htm",
+    "sales": "https://finetech.de/company/international-offices/"
+  }
+};
+const award=103100000, el=id=>document.getElementById(id);
+const groups=[
+ ['P','Advanced packaging','Prepare surfaces, cure adhesive and connect chip pads to carriers.','#006e78','#e1f7f5','M2 7l10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5'],
+ ['I','Heterogeneous integration','Place different chips on a shared carrier and inspect the assembly.','#2458a5','#e7f0ff','M2 6h8v8H2z M14 6h8v8h-8z M1 19h22 M6 14v5m12-5v5'],
+ ['T','Testing & reliability','Measure electrical performance, bond strength and thermal drift.','#6a49a7','#f0e9fd','M1 13h5l3-9 5 16 3-10 2 3h4']
+];
+const dollars=c=>(c/100).toLocaleString('en-US',{style:'currency',currency:'USD',minimumFractionDigits:c%100?2:0,maximumFractionDigits:2});
+const link=(u,t)=>'<a target="_blank" rel="noopener noreferrer" href="'+u+'">'+t+'</a>';
+const base=()=>data.map(d=>({q:d.qty,p:Math.round(d.cost*100)}));
+let lines=base(),scenario='base',tab='lab';
+const amount=i=>lines[i].q*lines[i].p;
+const sum=(key='')=>data.reduce((s,d,i)=>s+(d.id.startsWith(key)?amount(i):0),0);
+const units=()=>lines.reduce((s,l)=>s+l.q,0);
+const basis=i=>lines[i].p!==Math.round(data[i].cost*100)?'Edited':data[i].kind;
+const tag=i=>'<span class="tag '+(basis(i)==='Edited'?'edited':basis(i))+'">'+basis(i)+'</span>';
+el('sources').innerHTML=[['award','Federal award'],['fau','FAU announcement'],['fab','Existing Fab Lab'],['buy','FAU Procurement']].map(([k,n])=>link(src[k],n)).join(' ');
+function summary(){
+ const t=sum(),left=award-t,p=(100*t/award).toFixed(1);
+ el('totals').innerHTML=[['Federal award',dollars(award)],['Machines · '+units()+' units',dollars(t)],[left<0?'Over award':'Unallocated',dollars(Math.abs(left)),left<0?'bad':'good']].map(([a,b,c])=>'<div><div class="muted">'+a+'</div><div class="number '+(c||'')+'">'+b+'</div></div>').join('')+'<div><strong class="'+(left<0?'bad':'')+'">'+p+'% of award</strong><div class="bar"><i style="width:'+Math.min(p,100)+'%;background:'+(left<0?'#b44c3b':'#098c91')+'"></i></div><small>Machine costs only</small></div>';
+}
+function catalog(q=''){
+ const records=data.map((d,i)=>({...d,i})).filter(d=>[d.name,d.model,d.vendor,d.id,d.why,groups.find(g=>g[0]===d.id[0])[1]].join(' ').toLowerCase().includes(q.trim().toLowerCase()));
+ el('cards').innerHTML=groups.map(([key,n,desc,c,bg,path])=>{
+ const rows=records.filter(d=>d.id[0]===key);
+ if(!rows.length)return '';
+ return '<section class="box card" style="--accent:'+c+';--light:'+bg+'"><div class="cap"><h3 class="cat"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" fill="none"><path d="'+path+'"/></svg>'+n+'</h3><p class="muted">'+desc+'</p><div class="flex"><strong>'+dollars(sum(key))+'</strong><small>Category total</small></div></div>'+rows.map(({name,i,vendor})=>'<button class="item" data-index="'+i+'"><span><b>'+name+'</b><small>'+vendor+' · Qty '+lines[i].q+'</small></span><span>'+dollars(amount(i))+'<small>'+tag(i)+'</small></span></button>').join('')+'</section>'
+ }).join('')||'<p>No machines match your search.</p>'
+}
+function show(i){
+ const d=data[i],l=lines[i],a=el('detail');
+ a.innerHTML='<div class="dialoghead flex"><div><small>'+groups.find(g=>g[0]===d.id[0])[1]+' · '+d.id+'</small><h2 id="machine">'+d.name+'</h2>'+d.model+'</div><button class="close" aria-label="Close" onclick="this.closest(&quot;dialog&quot;).close()">×</button></div><div class="pad"><div class="flex"><b>'+l.q+' × '+dollars(l.p)+' = '+dollars(amount(i))+'</b>'+tag(i)+'</div><p class="muted">Original '+d.kind.toLowerCase()+' price per unit · '+dollars(Math.round(d.cost*100))+'<br>'+d.basis+'</p><div class="tools">'+link(d.url,d.vendor+' · '+(d.id==='P1'?'Sales & specifications':'Supplier page'))+(d.ref?link(d.ref,'Price evidence'):'')+(d.id==='I1'?link(src.sales,'US sales'):'')+'</div>'+[['Why buy it',d.why],['Student assignment',d.student],['How FAU benefits',d.fau],['Capacity and limits',d.capacity],['What to verify with the supplier',d.acceptance]].map(([t,v])=>'<h3>'+t+'</h3><p>'+v+'</p>').join('')+'<button class="solid" id="edit">Edit in budget</button></div>';
+ el('edit').onclick=()=>{a.close();render('budget');el('q'+i).focus()};a.showModal();a.scrollTop=0;
+}
+function budget(){
+ el('view').innerHTML='<div class="flex section"><h2>Machine budget</h2><div class="tools"><select id="scenario" aria-label="Budget scenario"><option value="base">Recommended plan</option><option value="shared">Shared equipment</option><option value="auto">Automated bonder</option><option value="custom" disabled>Custom plan</option></select><button id="reset">Reset plan</button></div></div><p class="entry">Change quantities or unit prices to model quotes. Set a quantity to zero to exclude a line. Switching scenarios replaces edits. Export a CSV before leaving this page or reloading.</p><p id="scenarioNote" class="note"></p><div class="box scroll"><table><thead><tr><th>Machine & model</th><th>Price basis</th><th>Quantity</th><th>USD per unit</th><th>Line total</th></tr></thead><tbody>'+groups.map(([key,n])=>'<tr class="sub"><td colspan="4">'+n+'</td><td id="total'+key+'"></td></tr>'+data.map((d,i)=>d.id[0]!==key?'':'<tr><td><button class="bare" data-index="'+i+'">'+d.name+'</button><br><small>'+d.model+'</small></td><td id="b'+i+'"></td><td><input type="number" class="qty" aria-label="'+d.name+' quantity" min="0" max="99" step="1" id="q'+i+'" value="'+lines[i].q+'"></td><td><input type="number" aria-label="'+d.name+' price" min="0" max="10000000" step=".01" id="p'+i+'" value="'+(lines[i].p/100).toFixed(2)+'"></td><td id="a'+i+'"></td></tr>').join('')).join('')+'</tbody></table></div><div class="note" id="stress"></div><p>Delivery, installation, fixtures, ventilation, training, calibration, consumables and maintenance need separate estimates. Confirm the approved equipment allocation before treating any difference as available funds.</p>';
+ el('scenario').value=scenario;
+ el('scenario').onchange=e=>reset(e.target.value);
+ el('reset').onclick=()=>reset('base');
+ data.forEach((d,i)=>['q','p'].forEach(k=>{
+ let field=el(k+i);
+ field.oninput=()=>{if(!field.value||!field.validity.valid){field.setAttribute('aria-invalid','true');el('export').disabled=true;field.reportValidity();return}
+ field.removeAttribute('aria-invalid');el('export').disabled=false;lines[i][k]=Math.round(field.valueAsNumber*(k==='p'?100:1));scenario='custom';el('scenario').value=scenario;update()};
+ field.onblur=()=>{field.value=k==='p'?(lines[i].p/100).toFixed(2):lines[i].q;field.removeAttribute('aria-invalid');el('export').disabled=false};
+ field.required=true;
+ }));
+ update()
+}
+function reset(s){lines=base();scenario=s;
+ if(s==='shared'){lines[1].q=0;lines[6].q=0}
+ if(s==='auto')lines[3].p=64311000;
+ budget()
+}
+function update(){
+ summary();data.forEach((d,i)=>{el('a'+i).textContent=dollars(amount(i));el('b'+i).innerHTML=tag(i)});
+ groups.forEach(([k])=>el('total'+k).textContent=dollars(sum(k)));
+ el('scenarioNote').innerHTML=({base:'Four pairs can inspect packages or run single-channel measurements in parallel. Rotate through shared machines under supervision.',shared:'Assumes confirmed access to a compatible probe station and plasma cleaner elsewhere. Allow for scheduling and access fees.',auto:'Replaces only the die bonder estimate with a $643,110 automated system benchmark from a '+link(src.alt,'2025 federal contract')+'. This is a different configuration.',custom:'Your edits apply to this session. Edited prices are user inputs. The evidence links describe the original assumptions.'})[scenario];
+ const test=Math.round(sum()*1.10),r=award-test;
+ el('stress').innerHTML='<b>What if setup adds 10%?</b> A hypothetical total of '+dollars(test)+' would be <b class="'+(r<0?'bad':'good')+'">'+dollars(Math.abs(r))+(r<0?' above':' below')+'</b> the award. This sensitivity test is excluded from machine totals.'
+}
+function render(t){
+ tab=t;document.querySelectorAll('[data-tab]').forEach(b=>{b.classList.toggle('on',b.dataset.tab===t);b.setAttribute('aria-pressed',b.dataset.tab===t)});
+ el('hero').hidden=t!=='lab';el('totals').style.marginTop=t==='lab'?'0':'25px';summary();
+ if(t==='lab'){
+ el('view').innerHTML='<div class="flex section"><div><h2>Equipment by category</h2><p class="muted">Select a machine for its purpose, student project and supplier.</p></div><input id="search" aria-label="Search machines" type="search" placeholder="Search machines or vendors"></div><div class="cards" id="cards"></div><div class="note"><b>Reading the prices</b> &nbsp; Listed prices come from supplier pages. Estimates use comparable purchases or market ranges. The plasma cleaner has a provisional allowance. All prices need written confirmation.</div><h2>Follow a sample through the lab</h2><div class="box pad" style="margin-top:14px"><p>Use a test carrier and pre-diced practice chips. Assign a sample ID and record an initial measurement. Compare two assembly routes below.</p><div class="tools"><button id="wire">Wire-bonded package</button><button id="flip">Multi-die package</button></div><div id="route"></div></div>';
+ el('search').oninput=e=>catalog(e.target.value);catalog();
+ function route(flip){
+ el('wire').classList.toggle('solid',!flip);el('flip').classList.toggle('solid',flip);
+ const steps=flip?[[6,'Map the contact pads'],[3,'Place two different dies on a carrier'],[4,'Assess underfill coverage where required'],[5,'Inspect edges and flag hidden connections for separate inspection'],[7,'Measure electrical continuity'],[10,'Compare drift after temperature exposure']]:[[1,'Compare prepared and control surfaces'],[4,'Measure adhesive deposits'],[3,'Place the die face up'],[2,'Review the adhesive cure record'],[0,'Connect the die pads to the carrier'],[5,'Annotate wire loops'],[7,'Compare electrical response'],[8,'Measure bond strength on sacrificial samples']];
+ el('route').innerHTML='<ol>'+steps.map(([i,t])=>'<li>'+t+' · <button class="bare" data-index="'+i+'">'+data[i].name+'</button></li>').join('')+'</ol><p class="muted">Conceptual learning path. Use approved laboratory procedures and trained supervision for physical work.</p>'
+ }el('wire').onclick=()=>route(false);el('flip').onclick=()=>route(true);route(false)
+ }else if(t==='budget')budget();
+ else el('view').innerHTML='<div class="section"><h2>Purchasing plan</h2><p>Start with the die bonder, probe station and pull/shear tester. Their combined base estimate is $665,000.</p></div><div class="two"><section class="box pad"><h3>Confirm the scope</h3><p>Review the award budget, existing commitments and delivery requirements with the project lead, Sponsored Programs and '+link(src.buy,'FAU Procurement')+'. The published project period ends August 31, 2027.</p><h3>Check existing capacity</h3><p>The '+link(src.fab,'FAU Fab Lab')+' lists PCB milling, Manncorp placement and four electronics stations. Confirm access, compatibility and staff availability. Check other facilities for probing, cleaning and hidden-joint inspection.</p><h3>Define a common sample</h3><p>Provide the same drawing, die sizes, pad pitch, finishes and test limits to each bidder. Ask for proof on representative samples. Compare service, lead time and total installed cost.</p></section><section class="box pad"><h3>Request comparable written quotes</h3><p>Route requests through FAU. Ask Procurement which competition and approval rules apply. Candidate models describe the required capabilities and equivalent systems can be considered.</p><p>Request USD pricing per unit, quantity breaks, essential accessories, shipping to Boca Raton, installation, training, warranty, recurring fees, calibration, lead time and quote expiration.</p><h3>Plan acceptance</h3><p>Confirm utilities, ventilation, static control and safety review before ordering. Agree on acceptance tests, data exports and staff training. Record the equipment location and owner at handover.</p></section></div><div class="section"><h2>Supplier directory</h2></div><div class="box scroll"><table><thead><tr><th>Candidate</th><th>Supplier or sales contact</th><th>Original unit basis</th><th>Evidence</th></tr></thead><tbody>'+data.map((d,i)=>'<tr><td><button data-index="'+i+'" class="bare">'+d.model+'</button></td><td>'+link(d.url,d.vendor)+(d.id==='P1'?' · 714-978-1551':'')+'</td><td>'+dollars(Math.round(d.cost*100))+'</td><td>'+link(d.ref||d.url,d.kind==='Estimate'?'Benchmark':d.kind==='Listed'?'Listing':'Request quote')+'</td></tr>').join('')+'</tbody></table></div>';
+}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.tab){render(b.dataset.tab);window.scrollTo(0,0)}if(b.dataset.index!==undefined)show(+b.dataset.index)});
+el('export').onclick=()=>{
+const rows=[['Category','ID','Machine','Candidate','Supplier','Quantity','Unit USD','Line USD','Basis','Supplier link','Benchmark','Original unit USD','Original rationale','Learning outcome','FAU benefit','Acceptance check'],...data.map((d,i)=>[groups.find(g=>g[0]===d.id[0])[1],d.id,d.name,d.model,d.vendor,lines[i].q,(lines[i].p/100).toFixed(2),(amount(i)/100).toFixed(2),basis(i),d.url,d.ref,d.cost,d.basis,d.student,d.fau,d.acceptance]),...groups.map(([k,n])=>[n,'Subtotal','','','','','',(sum(k)/100).toFixed(2)]),['Total machines',scenario,'','','',units(),'',(sum()/100).toFixed(2)],['Award',src.award,'','','','','',award/100],['Unallocated / (overrun)','','','','','','',((award-sum())/100).toFixed(2)],['Planning only • 2026-12-16','Site work, installation and operations excluded.']];
+ const csv=rows.map(row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+csv],{type:'text/csv;charset=utf-8'}));a.download='FAU-equipment-'+scenario+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)
+};
+render('lab')
+</script></body></html>
