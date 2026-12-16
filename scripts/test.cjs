@@ -6,8 +6,22 @@ let exported;
 const URL={createObjectURL(x){exported=x},revokeObjectURL(){}};
 eval(js+`
 assert.equal(data.length,11);
+assert.equal(Object.keys(photographs).length,data.length);
+const gallery=el('cards').innerHTML;
+assert.equal((gallery.match(/<img /g)||[]).length,data.length);
+assert.equal((gallery.match(/videoBtn/g)||[]).length,data.length);
+el('homeGroup').value='P';catalog();
+assert.equal((el('cards').innerHTML.match(/<img /g)||[]).length,3);
+el('homeGroup').value='';catalog('2450');
+assert.equal((el('cards').innerHTML.match(/<img /g)||[]).length,1);
+assert.ok(el('cards').innerHTML.includes('photos/T2.jpg'));
+catalog();
+
 for (const [idx,d] of data.entries()){
- const m=media[d.id];
+ const m=media[d.id],p=photographs[d.id];
+ assert.match(p.page,/^https:/);
+ assert.equal(fs.readFileSync(p.local).readUInt16BE(0),0xffd8);
+ for(const item of [d.model,p.local,m.pdf,youtube(m),machinePDF(d)])assert.ok(gallery.includes(item),item);
  assert.ok(fs.existsSync(machinePDF(d)));
  assert.match(m.vid,/^[A-Za-z0-9_-]{11}$/);
  assert.ok(m.pdf.startsWith('https://'));
@@ -15,6 +29,8 @@ for (const [idx,d] of data.entries()){
  openRoute();
  assert.ok(el('detail').innerHTML.includes(youtube(m)));
  assert.ok(el('detail').innerHTML.includes(m.pdf));
+ assert.ok(el('detail').innerHTML.includes(p.local));
+ assert.ok(el('collection').innerHTML.includes(p.local));
 }
 el('videoFilter').value='Exact model';el('videoFilter').onchange();
 assert.match(el('catalogCount').textContent,/6 of 11/);
