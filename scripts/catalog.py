@@ -19,7 +19,7 @@ M=[media[d['id']] for d in D]
 out=Path('catalogs')
 out.mkdir(exist_ok=True)
 assert len(D)==11 and sum(d['qty'] for d in D)==18
-assert round(sum(d['qty']*d['cost'] for d in D),2)==763250.21, 'Revise printed totals before publishing'
+assert len({d['id'][0] for d in D})==3
 N='#0A2543';T='#006B6A';W='#ffffff';B='#095B8F';G='#394F65';F='#EAF2F8';A='#9D4516'
 site='https://fau-semi-lab-planner.vercel.app/'
 groups={'P':'Advanced packaging','I':'Heterogeneous integration','T':'Testing and reliability'}
@@ -58,7 +58,7 @@ def cover():
  tx(36,75,'Semiconductor equipment catalog',27,N,True)
  para(36,102,'Use the machine name to open its planning sheet. Each page links to a technical document, a YouTube reference and the supplier. The video QR codes work with a printed copy.',540,11.2,G,15)
  box(36,143,540,64,N)
- for x,h,val in [(48,'MACHINE TYPES','11'),(176,'UNITS','18'),(274,'EQUIPMENT TOTAL','$763,250.21'),(433,'FEDERAL AWARD','$1,031,000')]:
+ for x,h,val in [(48,'MACHINE TYPES','11'),(176,'UNITS','18'),(274,'CATEGORIES','3'),(433,'FEDERAL AWARD','$1,031,000')]:
   tx(x,164,h,8.6,'#9BDFDF',True);tx(x,192,val,18,W,True)
  y=237
  for k,g in groups.items():
@@ -70,7 +70,7 @@ def cover():
    for x,v in [(387,str(d['qty'])),(473,cash(d['cost'])),(564,cash(d['cost']*d['qty']))]:tx(x,y+4,v,10,N,False,True)
    y+=30
   y+=7
- box(36,657,540,60,F);para(48,675,'The six listed prices total $60,250.21. Estimates and an allowance account for $703,000. Installation and operating costs are separate. Confirm configuration, delivery, support and campus purchasing requirements before ordering.',516,10,G,13)
+ box(36,657,540,60,F);para(48,675,'Six items have listed prices. Four use estimates and the plasma cleaner uses an allowance. Installation and operating costs are separate. Confirm configuration, delivery, support and campus purchasing requirements before ordering.',516,10,G,13)
  link(36,737,'Open interactive catalog',site+'#catalog');link(225,737,'Federal award',obj['src']['award']);link(395,737,'FAU Procurement',obj['src']['buy'])
  c.showPage()
 def page(i,allpages=False):

@@ -4,7 +4,7 @@ Independent planning tool for the [FAU Chip Design Hub](https://www.fau.edu/news
 
 ## Use the planner
 
-Open the [live catalog](https://fau-semi-lab-planner.vercel.app/#catalog) or download this repository and open [index.html](./index.html) with the catalogs and photos directories beside it. No dependencies or server are required. Select a machine to see the learning exercise, research use and acceptance checks. The **Budget** tab supports edits and scenario comparisons. Export the current plan as CSV before reloading or changing scenarios. Changes are local to the open page. Supplier links require an internet connection.
+Open the [live catalog](https://fau-semi-lab-planner.vercel.app/#catalog) or download this repository and open [index.html](./index.html) with style.css and the assets, catalogs and photos directories beside it. No dependencies or server are required. Select a machine to see the learning exercise, research use and acceptance checks. The **Budget** tab supports edits and scenario comparisons. Export the current plan as CSV before reloading or changing scenarios. Changes are local to the open page. Supplier links require an internet connection.
 
 ## Photo guide
 
@@ -29,8 +29,6 @@ The proposed plan includes 18 units across 11 equipment types. It assumes four p
 | Advanced packaging | $39,990.00 |
 | Heterogeneous integration | $458,045.21 |
 | Testing and reliability | $265,215.00 |
-| **Machine total** | **$763,250.21** |
-| Difference from award | $267,749.79 |
 
 ## Sourcing worksheet
 
@@ -50,10 +48,10 @@ Use the links for market research. Request written quotes and confirm the purcha
 | T4 | B&K Precision 891 | [TEquipment](https://www.tequipment.net/BK/891/LCR-Meters/?v=7388) | 2 | $2,035.00 | Listed |
 | T5 | TestEquity TE-107 | [TestEquity](https://www.testequity.com/product/16909-1-TE-107) | 1 | $13,745.00 | Listed |
 
-The listed lines total $60,250.21. The remaining $703,000 uses market benchmarks and a provisional $10,000 allowance for the plasma system. Configurations can differ materially. Separately price accessories, installation, delivery, training, site readiness, calibration, consumables and service. Reconcile all commitments against the approved budget.
+Six items use published prices. The others use estimates and a provisional allowance. Configurations can differ materially. Separately price accessories, installation, delivery, training, site readiness, calibration, consumables and service. Reconcile all commitments against the approved budget.
 
 ## Validation
 
-On the Budget tab, check the recommended total against the table above. Shared equipment excludes P2 and T1 and should total $628,250.21. The automated comparison uses a [different bonder contract](https://www.governmentcontracts.us/government-contracts/opportunity-details/44683868220900159.htm) and should total $956,360.21. Set I1 to two units in the recommended plan to verify an overrun of $182,250.21. Reset before exporting the original plan.
+On the Budget tab, check the category subtotals against the table above. Shared equipment excludes P2 and T1 and should total $628,250.21. The automated comparison uses a [different bonder contract](https://www.governmentcontracts.us/government-contracts/opportunity-details/44683868220900159.htm) and should total $956,360.21. Set I1 to two units in the recommended plan to verify an overrun of $182,250.21. Reset before exporting the original plan.
 
-The catalog, diagram and calculator are embedded in the HTML. Maintain the data array and update this summary when revising the planning basis.
+The catalog and calculator are embedded in the HTML. The hero is a rendered illustration of a wire-bonded chip. The locally hosted Inter fonts are distributed with their SIL Open Font License in assets/OFL.txt. Maintain the data array and update this summary when revising the planning basis.
