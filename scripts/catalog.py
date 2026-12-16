@@ -5,11 +5,15 @@ from reportlab.graphics.barcode.qr import QrCodeWidget
 from reportlab.graphics.shapes import Drawing
 from reportlab.graphics import renderPDF
 from pathlib import Path
+from io import BytesIO
+from reportlab.lib.utils import ImageReader
+from PIL import Image
 import json,fitz
 html=Path('index.html').read_text(encoding='utf-8')
 decoder=json.JSONDecoder()
 obj=decoder.raw_decode(html.split('const {data,src}=',1)[1])[0]
 media=decoder.raw_decode(html.split('const media=',1)[1])[0]
+photos=decoder.raw_decode(html.split('const photographs=',1)[1])[0]
 D=obj['data']
 M=[media[d['id']] for d in D]
 out=Path('catalogs')
@@ -74,6 +78,17 @@ def page(i,allpages=False):
  c.bookmarkPage(id);c.addOutlineEntry(id+'   '+d['name'],id)
  top(groups[id[0]],str(i+2)+'   /   12' if allpages else id+'   /   1 of 1')
  tx(36,72,id+'    '+d['name'],23,N,True);tx(36,94,d['model'],13,T,True)
+ photo=photos[id]
+ # Embed a print-size thumbnail. The site links to the larger original.
+ stream=BytesIO()
+ with Image.open(photo['local']) as thumb:
+  thumb.thumbnail((390,186),Image.Resampling.LANCZOS)
+  thumb.save(stream,'JPEG',quality=85)
+ stream.seek(0)
+ c.drawImage(ImageReader(stream),446,792-103,130,62,preserveAspectRatio=True,anchor='c')
+ c.linkURL(photo['page'],(446,792-103,576,792-41),thickness=0)
+ label='Photo from '+photo['author']+('  /  '+photo['scope'] if photo.get('scope') else '')
+ link(36,463,label,photo['page'],8.5)
  box(36,112,540,48,N)
  for x,h,val in [(48,'UNIT PRICE',cash(d['cost'])),(181,'QUANTITY',str(d['qty'])),(287,'LINE TOTAL',cash(d['qty']*d['cost'])),(439,'PRICE BASIS',d['kind'])]:
   tx(x,128,h,8.5,'#A1E3E9',True);tx(x,149,val,14,W,True)
@@ -81,7 +96,7 @@ def page(i,allpages=False):
  y=204
  for t,s in [('How it works',m['how']),('Input',m['input']),('Output',m['output']),('Why buy it',d['why']),('FAU benefit',d['fau']),('Student work',d['student']),('Supplier check',d['acceptance']),('Price evidence',d['basis'])]:
   tx(36,y,t,10,N,True);y=para(133,y,s,442,10.1,G,13.4)+8
- assert y<485,(id,y)
+ assert y<464,(id,y)
  link(36,485,d['vendor']+(' specifications' if id=='P1' else ' supplier page'),d['url'])
  if d['ref']:link(248,485,'Pricing reference',d['ref'])
  link(426,485,'Online machine page',site+'#machine-'+id)
@@ -112,6 +127,8 @@ for i in range(-1,len(D)):
   else:
    idx=i if i>=0 else j-1
    assert D[idx]['model'] in p.get_text()
+   assert len(p.get_images())==1
+   assert photos[D[idx]['id']]['page'] in [l.get('uri','') for l in p.get_links()]
    links=[l.get('uri','') for l in p.get_links()]
    assert M[idx]['pdf'] in links and any(M[idx]['vid'] in u for u in links)
 

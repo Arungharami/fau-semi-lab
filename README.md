@@ -4,7 +4,13 @@ Independent planning tool for the [FAU Chip Design Hub](https://www.fau.edu/news
 
 ## Use the planner
 
-Open the [live catalog](https://fau-semi-lab-planner.vercel.app/#catalog) or download this repository and open [index.html](./index.html) with the catalogs directory beside it. No dependencies or server are required. Select a machine to see the learning exercise, research use and acceptance checks. The **Budget** tab supports edits and scenario comparisons. Export the current plan as CSV before reloading or changing scenarios. Changes are local to the open page. Supplier links require an internet connection.
+Open the [live catalog](https://fau-semi-lab-planner.vercel.app/#catalog) or download this repository and open [index.html](./index.html) with the catalogs and photos directories beside it. No dependencies or server are required. Select a machine to see the learning exercise, research use and acceptance checks. The **Budget** tab supports edits and scenario comparisons. Export the current plan as CSV before reloading or changing scenarios. Changes are local to the open page. Supplier links require an internet connection.
+
+## Photo guide
+
+Each of the 11 equipment cards includes a sourced photo, the proposed model, a plain-language purpose, a one-page sheet, a technical PDF and a labeled YouTube link. The photos illustrate proposed configurations and do not document equipment ownership at FAU. Select a photo to see a larger view and open the credited source. The overview includes a walkthrough for wire bonding and a second route for multi-die assembly.
+
+The static site serves the photos from this repository. No build service, external hotlink or JavaScript package is required. The photographs object in index.html identifies the local photo and original source page. Use the source page to check the exact accessories and revision shown. When changing a model, update its photo, source, description and technical links before regenerating the PDFs.
 
 ## Machine references
 
@@ -12,7 +18,7 @@ The [12-page catalog](./catalogs/FAU-Machine-Catalog.pdf) and [individual machin
 
 Each model has one external technical PDF and a YouTube link. Six videos match the named model. P1 and P3 show related series, I3 and T1 show variants, and T5 uses a TestEquity range overview. Check the accessory and revision notes before comparing a quoted configuration. The documents and videos are hosted by their respective publishers. The QR codes point to the videos.
 
-To regenerate the planning PDFs after editing the equipment data or media in the HTML, run `python scripts/catalog.py` from the project root with Python 3, ReportLab and PyMuPDF installed. Run `node scripts/test.cjs` for catalog and budget checks. Recheck source links, changes to prices, and printed page layout before publishing a revised edition.
+To regenerate the planning PDFs after editing the equipment data or media in the HTML, run `python scripts/catalog.py` from the project root with Python 3, ReportLab, Pillow and PyMuPDF installed. Run `node scripts/test.cjs` for catalog and budget checks. Recheck source links, changes to prices, and printed page layout before publishing a revised edition.
 
 ## Machine budget
 
