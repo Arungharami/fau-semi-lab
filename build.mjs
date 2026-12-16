@@ -72,3 +72,11 @@ for(const [index,id] of ids.entries()){
 }
 await writeFile('dist/catalogs/FAU-Machine-Catalog.pdf',await combined.save());
 console.log('Verified',ids.length,'equipment images and created',ids.length+1,'photo PDFs');
+
+// Export preview images for visual QA and preservation in the static release.
+if(process.env.VERCEL_ENV==='preview'){
+ for (const [id,asset] of Object.entries(manifest)){
+   const file=await readFile('dist/'+asset.local);
+   await writeFile('dist/photos/'+id+'.json',JSON.stringify({asset,src:'data:image/jpeg;base64,'+file.toString('base64')}));
+ }
+}
