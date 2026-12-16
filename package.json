@@ -1,0 +1,7 @@
+{
+ "name":"fau-semiconductor-equipment-planner",
+ "version":"1.1.0",
+ "private":true,
+ "scripts":{"build":"node build.mjs","test":"node scripts/test.cjs"},
+ "dependencies":{"sharp":"0.34.5","pdf-lib":"1.17.1"}
+}
