@@ -4,7 +4,15 @@ Independent planning tool for the [FAU Chip Design Hub](https://www.fau.edu/news
 
 ## Use the planner
 
-Download [index.html](./index.html) and open it in a browser. No dependencies or server are required. Select a machine to see the learning exercise, research use and acceptance checks. The **Budget** tab supports edits and scenario comparisons. Export the current plan as CSV before reloading or changing scenarios. Changes are local to the open page. Supplier links require an internet connection.
+Open the [live catalog](https://fau-semi-lab-planner.vercel.app/#catalog) or download this repository and open [index.html](./index.html) with the catalogs directory beside it. No dependencies or server are required. Select a machine to see the learning exercise, research use and acceptance checks. The **Budget** tab supports edits and scenario comparisons. Export the current plan as CSV before reloading or changing scenarios. Changes are local to the open page. Supplier links require an internet connection.
+
+## Machine references
+
+The [12-page catalog](./catalogs/FAU-Machine-Catalog.pdf) and [individual machine sheets](./catalogs/) use the original proposed budget. For an edited scenario, export CSV to include current values and all resource URLs. Share a machine using its ID, for example [Keithley 2450](https://fau-semi-lab-planner.vercel.app/#machine-T2).
+
+Each model has one external technical PDF and a YouTube link. Six videos match the named model. P1 and P3 show related series, I3 and T1 show variants, and T5 uses a TestEquity range overview. Check the accessory and revision notes before comparing a quoted configuration. The documents and videos are hosted by their respective publishers. The QR codes point to the videos.
+
+To regenerate the planning PDFs after editing the equipment data or media in the HTML, run `python scripts/catalog.py` from the project root with Python 3, ReportLab and PyMuPDF installed. Run `node scripts/test.cjs` for catalog and budget checks. Recheck source links, changes to prices, and printed page layout before publishing a revised edition.
 
 ## Machine budget
 

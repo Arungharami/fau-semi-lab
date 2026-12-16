@@ -2,14 +2,63 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>FAU Semiconductor Lab | Equipment Planner</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:#102842;font:16px/1.48 Arial,Helvetica,sans-serif}header{background:#fff;border-bottom:1px solid #dde4ee}.wrap{width:92%;max-width:1230px;margin:auto}header .wrap,.flex,nav,.brand,.tools{display:flex;align-items:center;gap:16px}.flex,header .wrap{justify-content:space-between}.brand{gap:11px;line-height:1.13;font-size:18px;font-weight:bold;letter-spacing:-.45px}.brand small{display:block;font-weight:400;letter-spacing:.1px;margin-top:4px}.mark{background:#092d54;border-radius:11px;padding:8px}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button,.link,select{border:1px solid #cfd9e4;background:white;border-radius:8px;padding:10px 15px;font-size:14px;font-weight:bold}button:hover,.link:hover{background:#e9f4f9}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #e78c28;outline-offset:1px}nav button{border:0;background:transparent;padding:26px 9px 23px;border-radius:0;color:#51647a;border-bottom:3px solid transparent;font-size:15px}nav .on{border-bottom-color:#057495;color:#055f81}.solid{background:#0b3962;color:white;border-color:#0b3962}.solid:hover{background:#18567e}a{color:#046786;text-underline-offset:3px}.hero{background:radial-gradient(ellipse at 78% 55%,#0f4267 0,transparent 51%),#081f3c;color:white;border-radius:18px;position:relative;margin:28px 0 22px;overflow:hidden;isolation:isolate}.copy{padding:36px 0 37px 40px;width:57%}.eyebrow,th{letter-spacing:1.35px;text-transform:uppercase;font-size:12px;font-weight:700}.eyebrow{color:#7de0ed}h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,4.2vw,58px);letter-spacing:-.045em;line-height:1.05;margin:13px 0 15px}.hero p{color:#c8dcf1;max-width:490px;font-size:17px}.hero .foot{color:#a7c5e0;font-size:14px;margin-top:24px}.chip{position:absolute;height:100%;width:48%;top:0;right:0;z-index:-1;mask-image:linear-gradient(90deg,transparent,#000 13%,#000 94%,transparent)}.box,.totals{background:white;border-radius:14px;border:1px solid #dbe3ec}.totals{display:grid;grid-template-columns:1fr 1fr 1fr 1.2fr;padding:22px 0;align-items:center}.totals>div{padding:0 27px;border-right:1px solid #dfe6ee}.totals>div:last-child{border:none}.number{font-size:clamp(21px,2.3vw,32px);font-weight:bold;letter-spacing:-1.2px;line-height:1.26;margin-top:4px}.muted,small,footer{color:#52667c;font-size:14px}.good{color:#007462}.bad{color:#ac3232}.bar{height:10px;background:#e4ebf3;border-radius:8px;overflow:hidden;margin:10px 0 5px}.bar i{height:100%;display:block;background:#068b96}.section{margin:32px 0 17px;flex-wrap:wrap}h2{font-size:26px;letter-spacing:-.85px}h3{font-size:19px;letter-spacing:-.35px}input{padding:10px;border:1px solid #cfdae5;background:#fff;border-radius:7px;font-size:15px;max-width:100%}input[type=search]{width:235px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{display:flex;flex-direction:column;overflow:hidden}.cap{padding:19px 19px 15px;border-bottom:1px solid #e4e9ef;background:linear-gradient(120deg,var(--light),white)}.cat{color:var(--accent);display:flex;align-items:center;gap:9px;font-weight:bold;font-size:17px;letter-spacing:-.35px}.cat svg{width:25px;flex-shrink:0}.cap p{min-height:45px;margin:8px 0 10px}.cap strong{font-size:21px;letter-spacing:-.6px}.item{display:flex;justify-content:space-between;text-align:left;align-items:center;gap:10px;width:100%;border:0;padding:15px 18px;border-radius:0;border-bottom:1px solid #e4e9ef;font-size:15px}.item:last-child{border-bottom:0}.item small{display:block;font-size:13px;font-weight:400;margin-top:4px}.item span:last-child{text-align:right;white-space:nowrap}.item:hover b{text-decoration:underline}.item .muted{font-size:13px}.tag{display:inline-block;padding:3px 8px;border-radius:5px;font-size:12px;font-weight:bold;color:#89480c;background:#fff1dd}.Listed{color:#056554;background:#def6ed}.edited{background:#ebeeff;color:#424f91}.note{padding:18px 21px;background:#e5eff8;border-radius:10px;margin:18px 0;font-size:15px}.tools{gap:9px;flex-wrap:wrap}.link{text-decoration:none;display:inline-block}.pad{padding:23px}.pad p,.pad li{margin:7px 0 15px;line-height:1.55}.pad h3{margin-top:20px}.pad h3:first-child{margin-top:0}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{padding:12px 16px;border-bottom:1px solid #e1e7ed}th{background:#eaf0f7;color:#475d74}td input{width:125px;text-align:right}td .qty{width:72px}td:nth-child(n+3),th:nth-child(n+3){text-align:right}.bare{border:0;color:#03678c;padding:5px 0;font-size:15px}.bare:hover{text-decoration:underline}.sub{font-weight:bold;background:#f2f7fa}dialog{border:0;border-radius:15px;width:min(610px,96%);max-height:92dvh;padding:0;color:inherit}dialog::backdrop{background:#081c35aa}.dialoghead{background:#eef5fb;padding:18px 23px}.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.two .box{margin-top:16px}.close{align-self:start;font-size:18px;padding:3px 12px}footer{padding:23px 0 35px;margin-top:30px;border-top:1px solid #d4dfeb}footer a{display:inline-block;margin-right:12px}.entry{margin-bottom:19px;font-size:15px}select{appearance:none;padding-right:32px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%23456789' fill='none' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 10px center}
+*{box-sizing:border-box}body{margin:0;background:#f4f7fb;color:#102842;font:16px/1.48 Arial,Helvetica,sans-serif}header{background:#fff;border-bottom:1px solid #dde4ee}.wrap{width:92%;max-width:1230px;margin:auto}header .wrap,.flex,nav,.brand,.tools{display:flex;align-items:center;gap:16px}.flex,header .wrap{justify-content:space-between}.brand{gap:11px;line-height:1.13;font-size:18px;font-weight:bold;letter-spacing:-.45px}.brand small{display:block;font-weight:400;letter-spacing:.1px;margin-top:4px}.mark{background:#092d54;border-radius:11px;padding:8px}button,input,select{font:inherit;color:inherit}button,select{cursor:pointer}button,.link,select{border:1px solid #cfd9e4;background:white;border-radius:8px;padding:10px 15px;font-size:14px;font-weight:bold}button:hover,.link:hover{background:#e9f4f9}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #e78c28;outline-offset:1px}nav button{border:0;background:transparent;padding:26px 9px 23px;border-radius:0;color:#51647a;border-bottom:3px solid transparent;font-size:15px}nav .on{border-bottom-color:#057495;color:#055f81}.solid{background:#0b3962;color:white;border-color:#0b3962}.solid:hover{background:#18567e}a{color:#046786;text-underline-offset:3px}.hero{background:radial-gradient(ellipse at 78% 55%,#0f4267 0,transparent 51%),#081f3c;color:white;border-radius:18px;position:relative;margin:28px 0 22px;overflow:hidden;isolation:isolate}.copy{padding:36px 0 37px 40px;width:55%}.eyebrow,th{letter-spacing:1.35px;text-transform:uppercase;font-size:12px;font-weight:700}.eyebrow{color:#7de0ed}h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,4.2vw,58px);letter-spacing:-.045em;line-height:1.05;margin:13px 0 15px}.hero p{color:#c8dcf1;max-width:490px;font-size:17px}.hero .foot{color:#a7c5e0;font-size:14px;margin-top:24px}.chip{position:absolute;height:100%;width:48%;top:0;right:0;z-index:-1;mask-image:linear-gradient(90deg,transparent,#000 13%,#000 94%,transparent)}.box,.totals{background:white;border-radius:14px;border:1px solid #dbe3ec}.totals{display:grid;grid-template-columns:1fr 1fr 1fr 1.2fr;padding:22px 0;align-items:center}.totals>div{padding:0 27px;border-right:1px solid #dfe6ee}.totals>div:last-child{border:none}.number{font-size:clamp(21px,2.3vw,32px);font-weight:bold;letter-spacing:-1.2px;line-height:1.26;margin-top:4px}.muted,small,footer{color:#52667c;font-size:14px}.good{color:#007462}.bad{color:#ac3232}.bar{height:10px;background:#e4ebf3;border-radius:8px;overflow:hidden;margin:10px 0 5px}.bar i{height:100%;display:block;background:#068b96}.section{margin:32px 0 17px;flex-wrap:wrap}h2{font-size:26px;letter-spacing:-.85px}h3{font-size:19px;letter-spacing:-.35px}input{padding:10px;border:1px solid #cfdae5;background:#fff;border-radius:7px;font-size:15px;max-width:100%}input[type=search]{width:235px}.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.card{display:flex;flex-direction:column;overflow:hidden}.cap{padding:19px 19px 15px;border-bottom:1px solid #e4e9ef;background:linear-gradient(120deg,var(--light),white)}.cat{color:var(--accent);display:flex;align-items:center;gap:9px;font-weight:bold;font-size:17px;letter-spacing:-.35px}.cat svg{width:25px;flex-shrink:0}.cap p{min-height:45px;margin:8px 0 10px}.cap strong{font-size:21px;letter-spacing:-.6px}.item{display:flex;justify-content:space-between;text-align:left;align-items:center;gap:10px;width:100%;border:0;padding:15px 18px;border-radius:0;border-bottom:1px solid #e4e9ef;font-size:15px}.item:last-child{border-bottom:0}.item small{display:block;font-size:13px;font-weight:400;margin-top:4px}.item span:last-child{text-align:right;white-space:nowrap}.item:hover b{text-decoration:underline}.item .muted{font-size:13px}.tag{display:inline-block;padding:3px 8px;border-radius:5px;font-size:12px;font-weight:bold;color:#89480c;background:#fff1dd}.Listed{color:#056554;background:#def6ed}.edited{background:#ebeeff;color:#424f91}.note{padding:18px 21px;background:#e5eff8;border-radius:10px;margin:18px 0;font-size:15px}.tools{gap:9px;flex-wrap:wrap}.link{text-decoration:none;display:inline-block}.pad{padding:23px}.pad p,.pad li{margin:7px 0 15px;line-height:1.55}.pad h3{margin-top:20px}.pad h3:first-child{margin-top:0}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;text-align:left;font-variant-numeric:tabular-nums;white-space:nowrap}td,th{padding:12px 16px;border-bottom:1px solid #e1e7ed}th{background:#eaf0f7;color:#475d74}td input{width:125px;text-align:right}td .qty{width:72px}td:nth-child(n+3),th:nth-child(n+3){text-align:right}.bare{border:0;color:#03678c;padding:5px 0;font-size:15px}.bare:hover{text-decoration:underline}.sub{font-weight:bold;background:#f2f7fa}dialog{border:0;border-radius:15px;width:min(610px,96%);max-height:92dvh;padding:0;color:inherit}dialog::backdrop{background:#081c35aa}.dialoghead{background:#eef5fb;padding:18px 23px}.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}.two .box{margin-top:16px}.close{align-self:start;font-size:18px;padding:3px 12px}footer{padding:23px 0 35px;margin-top:30px;border-top:1px solid #d4dfeb}footer a{display:inline-block;margin-right:12px}.entry{margin-bottom:19px;font-size:15px}select{appearance:none;padding-right:32px;background:white url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%23456789' fill='none' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 10px center}
 @media(max-width:1000px){.cards{grid-template-columns:1fr 1fr}.totals>div{padding:0 16px}.copy{padding-left:27px}.brand{font-size:16px}nav{gap:4px}.item{font-size:14px}.hero p{font-size:16px}}
 @media(max-width:790px){header .wrap{flex-wrap:wrap;gap:5px;padding-top:13px}nav{order:3;width:100%;justify-content:space-around}nav button{padding:12px 4px}.totals{grid-template-columns:1fr 1fr;row-gap:20px}.totals>div:nth-child(2){border:none}.hero{margin:16px 0}.copy{width:100%;padding:23px 23px 0}.chip{position:relative;display:block;width:100%;height:192px;margin:4px 0}.hero .foot{margin-top:12px}.cards,.two{grid-template-columns:1fr}.cap p{min-height:0}.section{margin-top:23px}.pad{padding:17px}.section input{width:100%}.number{font-size:22px}.brand small{font-size:12px}.brand{font-size:16px}.solid{padding:10px}.wrap{width:94%}.item{font-size:15px}.mark{padding:5px}.hero h1{font-size:36px}.totals .muted{font-size:13px}.totals>div{padding:0 12px}}
 @media(max-width:395px){.number{font-size:19px}.brand{font-size:14px}.brand small{font-size:12px}.item{padding:13px}.solid{font-size:13px}.hero h1{font-size:32px}.cat{font-size:16px}}
+.catalogLead{margin:24px 0 22px;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:28px 30px;background:linear-gradient(112deg,#081f3c,#0d4266);color:#fff;border-radius:15px}
+.catalogLead h1{font-size:clamp(29px,3.4vw,42px);margin:9px 0}
+.catalogLead p{color:#d5e7f5;max-width:650px}
+.catalogLead .link,.quickPDF{display:inline-flex;align-items:center;gap:9px;flex-shrink:0;text-decoration:none}
+.catalogLead .link{padding:13px 16px;border:none;color:#0c375e}
+.catalogLead svg,.res svg,.quickPDF svg,.catalogTitle svg{width:20px;height:20px;flex:none}
+.quickPDF{font-size:14px;color:#b2f5fe;margin-top:16px;font-weight:bold}
+.quickPDF:hover,.res:hover strong{text-decoration:underline}
+.filters{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin:22px 0 12px}
+.filters input{flex:1;min-width:220px}
+.filters select{max-width:100%}
+.filters button{min-height:42px}
+.groupName{font-size:21px;letter-spacing:-.5px;margin:23px 0 10px}
+.card{align-self:start}
+.catalogGrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,335px),1fr));gap:16px}
+.resourceCard{padding:18px;display:flex;flex-direction:column}
+.catalogTitle{display:flex;align-items:center;gap:10px;font-size:17px;letter-spacing:-.35px}
+.catalogTitle span{font:700 13px monospace;color:#076562;background:#e0f5f2;padding:5px 8px;border-radius:6px}
+.resourceCard>p{margin:9px 0 14px;line-height:1.4}
+.resourceCard>.flex{margin-top:auto;padding-top:14px}
+.resourceCard .muted{font-size:14px}
+.resourceCard .bare{text-align:left}
+.shelf{display:grid;gap:8px}
+.res{display:flex;align-items:center;gap:12px;padding:12px;background:#f5f8fb;color:#0b3f64;border:1px solid #dfE7ee;border-radius:9px;text-decoration:none;line-height:1.35}
+.res:hover{background:#eaf4fc;border-color:#80a7c5}
+.res strong{font-size:15px;display:block}
+.res small{margin-top:3px;display:block;font-size:13px}
+.res.clip svg{color:#b63336}.res.source svg{color:#06705f}
+.res.clip{background:#fffafa;border-color:#f2dbdb}
+.res.clip:hover{background:#fff1f1;border-color:#d2a7a7}
+.res span{min-width:0;overflow-wrap:anywhere}
+.match{font-size:12px;color:#8b430a;font-weight:bold;display:block;margin-bottom:3px}
+.exact{color:#06705f}
+.res.summary{background:#eaf3fb}
+.res.summary:hover{border-color:#32678c}
+dialog{width:min(680px,96%);overscroll-behavior:contain}
+dialog .dialoghead{position:sticky;top:0;z-index:2}
+dialog h2{font-size:23px}dialog .shelf{margin:13px 0}
+dialog .pad .muted{font-size:14px}
+.specs{display:flex;gap:7px;flex-wrap:wrap;margin:13px 0}
+.specs span{background:#eaf5f4;color:#075b58;font-size:14px;border-radius:6px;padding:6px 9px}
+.flow{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.flow div{padding:12px;background:#f1f5fa;border-radius:8px;font-size:15px}
+.flow b{display:block;color:#135678;font-size:13px;letter-spacing:.45px;margin-bottom:4px}
+.detailEnd{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.cap .cat{line-height:1.3}
+@media(max-width:1020px){.catalogLead{flex-wrap:wrap}header .wrap{gap:8px}nav button{font-size:14px;padding-left:6px;padding-right:6px}}
+@media(max-width:790px){.catalogLead{padding:21px;margin-top:15px}.filters>*{flex:1 1 100%}.filters input{width:100%}.filters{gap:8px}.resourceCard{padding:14px}dialog h2{font-size:19px}dialog .dialoghead{padding:12px 16px}nav{justify-content:space-between;gap:0}nav button{padding:12px 3px;font-size:14px}.quickPDF{margin-top:13px}.hero .foot{margin-top:10px}}
+@media(max-width:480px){.flow{grid-template-columns:1fr}.catalogTitle{font-size:16px}.resourceCard .flex{gap:6px}.resourceCard .flex small{font-size:13px}.res{padding:10px}nav button{font-size:13px}}
 </style></head>
 <body>
-<header><div class="wrap"><div class="brand"><svg width="39" height="39" viewBox="0 0 24 24" class="mark" stroke="#8ae6f4" stroke-width="1.6" fill="none" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 0v4m4-4v4m4-4v4M8 20v4m4-4v4m4-4v4M0 8h4m-4 4h4m-4 4h4M20 8h4m-4 4h4m-4 4h4"/><rect x="8" y="8" width="8" height="8" fill="#8ae6f4"/></svg><div>Chip Design Hub<small>Florida Atlantic University</small></div></div><nav><button data-tab="lab">Virtual lab</button><button data-tab="budget">Budget</button><button data-tab="buy">Purchasing</button></nav><button class="solid" id="export">Export CSV</button></div></header>
-<main class="wrap"><section class="hero" id="hero"><div class="copy"><div class="eyebrow">Phase 1 &nbsp; / &nbsp; Equipment proposal</div><h1>Virtual<br>semiconductor lab</h1><p>Explore the machines that turn individual chips into a working package and test the finished assembly.</p><div class="foot">NIST award 60NANB26D120 &nbsp; · &nbsp; Sep 2026 – Aug 2027</div></div><svg class="chip" viewBox="0 0 560 330" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<header><div class="wrap"><div class="brand"><svg width="39" height="39" viewBox="0 0 24 24" class="mark" stroke="#8ae6f4" stroke-width="1.6" fill="none" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 0v4m4-4v4m4-4v4M8 20v4m4-4v4m4-4v4M0 8h4m-4 4h4m-4 4h4M20 8h4m-4 4h4m-4 4h4"/><rect x="8" y="8" width="8" height="8" fill="#8ae6f4"/></svg><div>Chip Design Hub<small>Florida Atlantic University</small></div></div><nav><button data-tab="lab">Virtual lab</button><button data-tab="catalog">Catalog</button><button data-tab="budget">Budget</button><button data-tab="buy">Purchasing</button></nav><button class="solid" id="export">Export CSV</button></div></header>
+<main class="wrap"><section class="hero" id="hero"><div class="copy"><div class="eyebrow">Phase 1 &nbsp; / &nbsp; Equipment proposal</div><h1>Virtual<br>semiconductor lab</h1><p>Explore the machines that turn individual chips into a working package and test the finished assembly.</p><a class="quickPDF" href="catalogs/FAU-Machine-Catalog.pdf" download><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/></svg>Download machine catalog · PDF</a><div class="foot">NIST award 60NANB26D120 &nbsp; · &nbsp; Sep 2026 – Aug 2027</div></div><svg class="chip" viewBox="0 0 560 330" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
  <linearGradient id="plate" x2="1" y2=".85"><stop stop-color="#308cb2"/><stop offset=".55" stop-color="#11517d"/><stop offset="1" stop-color="#103758"/></linearGradient>
  <linearGradient id="edge"><stop stop-color="#30b9c5"/><stop offset=".5" stop-color="#06547f"/><stop offset="1" stop-color="#062542"/></linearGradient>
  <linearGradient id="gold"><stop stop-color="#fdab53"/><stop offset=".5" stop-color="#ffe39b"/><stop offset="1" stop-color="#ec8936"/></linearGradient>
@@ -249,11 +298,259 @@ function catalog(q=''){
  return '<section class="box card" style="--accent:'+c+';--light:'+bg+'"><div class="cap"><h3 class="cat"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" fill="none"><path d="'+path+'"/></svg>'+n+'</h3><p class="muted">'+desc+'</p><div class="flex"><strong>'+dollars(sum(key))+'</strong><small>Category total</small></div></div>'+rows.map(({name,i,vendor})=>'<button class="item" data-index="'+i+'"><span><b>'+name+'</b><small>'+vendor+' · Qty '+lines[i].q+'</small></span><span>'+dollars(amount(i))+'<small>'+tag(i)+'</small></span></button>').join('')+'</section>'
  }).join('')||'<p>No machines match your search.</p>'
 }
-function show(i){
- const d=data[i],l=lines[i],a=el('detail');
- a.innerHTML='<div class="dialoghead flex"><div><small>'+groups.find(g=>g[0]===d.id[0])[1]+' · '+d.id+'</small><h2 id="machine">'+d.name+'</h2>'+d.model+'</div><button class="close" aria-label="Close" onclick="this.closest(&quot;dialog&quot;).close()">×</button></div><div class="pad"><div class="flex"><b>'+l.q+' × '+dollars(l.p)+' = '+dollars(amount(i))+'</b>'+tag(i)+'</div><p class="muted">Original '+d.kind.toLowerCase()+' price per unit · '+dollars(Math.round(d.cost*100))+'<br>'+d.basis+'</p><div class="tools">'+link(d.url,d.vendor+' · '+(d.id==='P1'?'Sales & specifications':'Supplier page'))+(d.ref?link(d.ref,'Price evidence'):'')+(d.id==='I1'?link(src.sales,'US sales'):'')+'</div>'+[['Why buy it',d.why],['Student assignment',d.student],['How FAU benefits',d.fau],['Capacity and limits',d.capacity],['What to verify with the supplier',d.acceptance]].map(([t,v])=>'<h3>'+t+'</h3><p>'+v+'</p>').join('')+'<button class="solid" id="edit">Edit in budget</button></div>';
- el('edit').onclick=()=>{a.close();render('budget');el('q'+i).focus()};a.showModal();a.scrollTop=0;
+const media={
+  "P1": {
+    "id": "P1",
+    "doc": "Equipment guide",
+    "publisher": "University of Illinois Chicago",
+    "scope": "7476E gold-wire setup. Confirm wire and tooling for the ordered system.",
+    "vid": "81izTjL2MW0",
+    "channel": "West Bond Inc.",
+    "title": "7476E wire bonding",
+    "match": "Series",
+    "note": "The manufacturer identifies the 7476E-79 series. Check the head and workholder against the proposed configuration.",
+    "specs": "Manual X-Y-Z positioning | Wedge-to-wedge bonds | Ultrasonic or thermosonic",
+    "how": "The wedge joins a fine wire to a die pad and then to a carrier pad. Bond geometry and wire access depend on the tool and fixture.",
+    "input": "Practice die, carrier and compatible wire",
+    "output": "Connected pads and a wire-loop inspection record",
+    "question": "What limits access to the second pad, and how would you verify the connection electrically?",
+    "pdf": "https://rrc.uic.edu/wp-content/uploads/sites/112/2020/02/Westbond_Wedge-Wedge_Gold_Wire_Bonder.pdf"
+  },
+  "P2": {
+    "id": "P2",
+    "doc": "User manual",
+    "publisher": "Harrick Plasma",
+    "scope": "PDC-32G manual. Check the voltage variant and pump compatibility.",
+    "vid": "6RNz1vQu3zc",
+    "channel": "Bid Service LLC",
+    "title": "PDC-32G equipment inspection",
+    "match": "Exact model",
+    "note": "Third-party inspection of a particular unit. Its condition and included accessories do not establish the scope of a new quote.",
+    "specs": "115 V model | 18 W maximum RF power | 3-inch diameter chamber",
+    "how": "A radio-frequency field excites gas in a vacuum chamber. Surface treatment can change adhesion, which must be evaluated using matched samples.",
+    "input": "Compatible test coupons and an untreated comparison group",
+    "output": "Prepared coupons and a record of the treatment group",
+    "question": "How would you isolate the effect of surface preparation from differences in the adhesive?",
+    "pdf": "https://harrickplasma.com/wp-content/uploads/2025/06/PDC-32G-UserManual-2025-v3.pdf"
+  },
+  "P3": {
+    "id": "P3",
+    "doc": "Series specification",
+    "publisher": "Across International via DigiVac",
+    "scope": "The AT09-UL sheet covers a related variant. Use the supplier listing to confirm the AT09-316L-UL chamber and options.",
+    "vid": "Z_0xHP4d954",
+    "channel": "Across International",
+    "title": "AccuTemp vacuum oven overview",
+    "match": "Series",
+    "note": "AT series overview. The featured sizes and options may differ from the 0.9 cu ft unit.",
+    "specs": "0.9 cu ft chamber | 250 °C rated maximum | 110 V, 60 Hz",
+    "how": "The chamber combines heat and reduced pressure. A material-specific cure schedule and a separate temperature record help distinguish cure variation from placement errors.",
+    "input": "Assemblies with an approved adhesive and a reference sensor",
+    "output": "Cured samples, temperature history and visual inspection",
+    "question": "Which controls or accessories would you need to verify the temperature at the sample?",
+    "pdf": "https://cdn.digivac.com/wp-content/uploads/2024/12/AccuTemp-Vacuum-Drying-Oven-Series-Specification-VO.UL-SS0013-Rev.-C-06.03.2021-5.pdf"
+  },
+  "I1": {
+    "id": "I1",
+    "doc": "Product brochure",
+    "publisher": "Finetech",
+    "scope": "FINEPLACER lambda 2, revision 2.3.1. Check which process modules are included.",
+    "vid": "wE1O_mpEZmw",
+    "channel": "Finetech",
+    "title": "FINEPLACER lambda 2 for optical assemblies",
+    "match": "Exact model",
+    "note": "The demonstration uses optical assemblies. Ask for placement data on the intended die and carrier geometry.",
+    "specs": "Submicron positioning class | Optical alignment | Modular bonding tools",
+    "how": "The optics align features on the chip with matching carrier features. Tooling holds the parts in position during attachment. The finished assembly still requires measurement.",
+    "input": "Pre-cut practice dies, a patterned carrier and alignment marks",
+    "output": "Multi-die assembly with measured offsets from the layout",
+    "question": "How would you separate a positioning error from movement during the bond?",
+    "pdf": "https://finetech.de/wp-content/uploads/2022/11/Product-Information_lambda2_rev2.3.1_EN_web-1.pdf?download=1"
+  },
+  "I2": {
+    "id": "I2",
+    "doc": "Operating manual",
+    "publisher": "Nordson EFD via J.A. Crawford",
+    "scope": "Ultimus I and II manual. The part-number table identifies calibrated Ultimus I part 7012584.",
+    "vid": "aUp8HTc82ao",
+    "channel": "Nordson EFD",
+    "title": "Ultimus I dispensing on a circuit board",
+    "match": "Exact model",
+    "note": "The video shows the Ultimus I platform. It does not establish the calibration certificate for the quoted 7012584 unit.",
+    "specs": "Calibrated 7012584 | 0–100 psi range | Time and pressure control",
+    "how": "A controlled pulse drives fluid from a syringe barrel through a tip. Repeatability depends on the material, tip, pressure and timing. A separate motion stage may be needed.",
+    "input": "Approved assembly fluid, barrel, tip and patterned coupon",
+    "output": "Deposit array with dot area measurements",
+    "question": "How would you tell whether a change in dot size came from the material or the dispenser?",
+    "pdf": "https://www.jacrawfordco.com/wp-content/uploads/2023/10/Nordson-EFD-Ultimus-I-II-Operating-Manual-2023.pdf"
+  },
+  "I3": {
+    "id": "I3",
+    "doc": "Series manual",
+    "publisher": "AmScope via Union College",
+    "scope": "SM-3 family manual. Confirm the exact light, stand and 5 MP camera separately.",
+    "vid": "uOVgAuYPucg",
+    "channel": "The Watch Repairer's Perspective",
+    "title": "SM-3T with a Bresser camera",
+    "match": "Variant",
+    "note": "Independent review of the SM-3T with a different camera. The recording is not evidence of image quality for the proposed 5 MP kit.",
+    "specs": "7–45× optical zoom | 5 MP camera | Single-arm boom stand",
+    "how": "Separate optical paths provide depth perception while a camera records visible features. A calibrated scale is needed for dimensional comparisons.",
+    "input": "Mounted assembly, lighting and scale reference",
+    "output": "Annotated images of wire loops, pad edges and deposits",
+    "question": "Which defects would remain hidden under the chip even with higher magnification?",
+    "pdf": "https://bpb-us-w2.wpmucdn.com/muse.union.edu/dist/c/690/files/2021/08/AmScope_SM-3_Manual.pdf"
+  },
+  "T1": {
+    "id": "T1",
+    "doc": "Series datasheet",
+    "publisher": "Signatone via Microworld",
+    "scope": "S-1160 series, version 1.5. Verify microscope mount and positioner options.",
+    "vid": "L0JAqX_VbkY",
+    "channel": "Bridge Tronic Global",
+    "title": "S-1160 A-8-N station inspection",
+    "match": "Variant",
+    "note": "Reseller view of an A-8-N configuration. The proposed series has several mount and chuck options.",
+    "specs": "Manual X-Y stage | 150–200 mm wafer class | Adjustable platen",
+    "how": "A stage positions the sample under a microscope. Separate probes contact the pads and connect them to a measurement instrument. Small loose dies may need a dedicated fixture.",
+    "input": "Accessible pad array, matched holder and external measurement unit",
+    "output": "Pad contact map and repeated measurement series",
+    "question": "Which parts of the quoted setup establish electrical contact, and which instrument records the result?",
+    "pdf": "https://www.microworld.eu/media/produit/437/mw-s1160-brochure.pdf"
+  },
+  "T2": {
+    "id": "T2",
+    "doc": "Datasheet",
+    "publisher": "Tektronix / Keithley",
+    "scope": "Keithley 2450 instrument specifications. Verify firmware and software compatibility before ordering.",
+    "vid": "PiBKeba5P4E",
+    "channel": "KeithleyInst",
+    "title": "Model 2450 current–voltage measurements",
+    "match": "Exact model",
+    "note": "Demonstrates a 2450 with KickStart. The software interface and licensing can differ by release.",
+    "specs": "One channel | 20 W power envelope | 200 V and 1 A range limits",
+    "how": "An integrated source and meter apply one electrical quantity and measure the response. Voltage and current limits cannot both be reached at once within the rated power envelope.",
+    "input": "Test structure with accessible contacts and compatible leads",
+    "output": "Current–voltage curve with sample ID and measurement settings",
+    "question": "What changes in the curve could come from the contact fixture rather than the device?",
+    "pdf": "https://download.tek.com/datasheet/1KW-60904-2_2450_Datasheet_020321.pdf"
+  },
+  "T3": {
+    "id": "T3",
+    "doc": "Product brochure",
+    "publisher": "Nordson via Amtest Group",
+    "scope": "4000Plus platform and cartridge options. Confirm low-force ranges for the proposed samples.",
+    "vid": "0vrDUcys1ZY",
+    "channel": "Nordson Test & Inspection",
+    "title": "4000Plus bond and materials testing",
+    "match": "Exact model",
+    "note": "The available test modes depend on the purchased cartridges, hooks and fixtures.",
+    "specs": "Wire pull | Die shear | Interchangeable force cartridges",
+    "how": "A force transducer measures load while a tool pulls a wire or pushes against a die. The force at failure and the fracture location describe different aspects of the joint.",
+    "input": "Sacrificial packages and an appropriate test fixture",
+    "output": "Force distribution and classified failure locations",
+    "question": "Can two samples with the same peak force fail at different interfaces?",
+    "pdf": "https://amtest-group.com/wp-content/uploads/2023/04/4000Plus-Bondtester-Brochure-Nordson-TI_TEST.pdf"
+  },
+  "T4": {
+    "id": "T4",
+    "doc": "Datasheet",
+    "publisher": "B&K Precision",
+    "scope": "Model 891 specifications and available fixtures. Verify the required measurement range.",
+    "vid": "G1fSgu3irNs",
+    "channel": "B&K Precision Corporation",
+    "title": "Model 891 overview",
+    "match": "Exact model",
+    "note": "The overview describes the 891. Confirm the fixture and measurement conditions for small package parasitics.",
+    "specs": "20 Hz–300 kHz | 300-point sweep | 0.05% best impedance accuracy",
+    "how": "The meter measures impedance under an AC stimulus and reports quantities such as capacitance and inductance. Fixture contributions matter, particularly for small values.",
+    "input": "Two carrier layouts and a compensated test fixture",
+    "output": "Frequency-dependent impedance comparison",
+    "question": "How much of the apparent difference remains after fixture compensation?",
+    "pdf": "https://bkpmedia.s3.us-west-1.amazonaws.com/downloads/datasheets/en-us/891_datasheet.pdf"
+  },
+  "T5": {
+    "id": "T5",
+    "doc": "Operation manual",
+    "publisher": "TestEquity",
+    "scope": "Models 106 and 107. Confirm the controller revision and serial range before relying on the instructions.",
+    "vid": "_JrKdwdUPwk",
+    "channel": "TestEquity",
+    "title": "Environmental chamber range",
+    "match": "Overview",
+    "note": "Manufacturer overview of multiple chambers. An exact TE-107 video was not located. Use the manual and supplier page for model specifications.",
+    "specs": "0.7 cu ft | −42 to 130 °C | Temperature only",
+    "how": "The chamber controls air temperature around the assembly. A reference sensor helps distinguish chamber setpoint from the actual temperature at the device.",
+    "input": "Packaged samples, comparison group and a reference sensor",
+    "output": "Temperature trace and measured electrical drift after exposure",
+    "question": "How would you account for sample temperature lag when comparing two packages?",
+    "pdf": "https://www.testequity.com/UserFiles/documents/pdfs/106-107.pdf"
+  }
+};
+const fullCatalog='catalogs/FAU-Machine-Catalog.pdf';
+function icon(type){
+ const paths={sheet:'<path d="M5 3h9l5 5v13H5zM14 3v6h5M8 13h8m-8 4h6"/>',download:'<path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/>',play:'<rect x="2" y="5" width="20" height="14" rx="4"/><path fill="currentColor" stroke="none" d="M10 8.3v7.4l6-3.7z"/>'};
+ return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" aria-hidden="true">'+paths[type]+'</svg>'
 }
+const youtube=m=>'https://www.youtube.com/watch?v='+m.vid;
+const machinePDF=d=>'catalogs/'+d.id+'.pdf';
+function resources(i,extended=false){
+ const d=data[i],m=media[d.id];
+ return '<div class="shelf"><a class="res summary" download href="'+machinePDF(d)+'">'+icon('download')+'<span><strong>Download machine sheet</strong><small>'+d.id+' · 1-page PDF · Baseline budget</small></span></a>'+
+ '<a class="res source" target="_blank" rel="noopener noreferrer" href="'+m.pdf+'">'+icon('sheet')+'<span><strong>'+m.doc+' · PDF</strong><small>'+m.publisher+'</small>'+(extended?'<small>'+m.scope+'</small>':'')+'</span></a>'+
+ '<a class="res clip" target="_blank" rel="noopener noreferrer" href="'+youtube(m)+'">'+icon('play')+'<span><span class="match '+(m.match==='Exact model'?'exact':'')+'">YouTube · '+m.match+'</span><strong>'+m.title+'</strong><small>'+m.channel+'</small>'+(extended?'<small>'+m.note+'</small>':'')+'</span></a></div>'
+}
+function catalogView(){
+ el('view').innerHTML='<section class="catalogLead"><div><div class="eyebrow">11 machine types · 3 categories</div><h1>Machine catalog</h1><p>Compare technical documents, see a demonstration or take a one-page sheet to a supplier meeting.</p></div><a class="link" href="'+fullCatalog+'" download>'+icon('download')+'Download catalog · 12 pages</a></section>'+
+ '<div class="filters"><input type="search" id="lookup" aria-label="Search catalog" placeholder="Search by machine, model or supplier"><select id="area" aria-label="Equipment category"><option value="">All categories</option>'+groups.map(([k,n])=>'<option value="'+k+'">'+n+'</option>').join('')+'</select><select id="videoFilter" aria-label="Video match"><option value="">All YouTube videos</option><option>Exact model</option><option>Series</option><option>Variant</option><option>Overview</option></select><button id="clearFilters">Clear filters</button></div>'+
+ '<div class="muted" role="status" id="catalogCount"></div><div id="collection"></div><div class="note">PDF sheets reflect the original proposal. Export a CSV for edited prices and quantities. External manuals and videos may show other accessories or configurations. Use current approved procedures and supervision for laboratory work.</div>';
+ function filter(){
+  const normalize=s=>s.toLowerCase().replace(/[^a-z0-9]+/g,'');
+  const query=normalize(el('lookup').value),match=el('videoFilter').value,category=el('area').value;
+  let count=0;
+  el('collection').innerHTML=groups.map(([k,n])=>{
+   if(category && k!==category)return '';
+   const cards=data.map((d,i)=>{
+    const m=media[d.id];
+    if(d.id[0]!==k||match&&m.match!==match||!normalize([d.id,d.name,d.model,d.vendor,n,m.publisher,m.channel,m.title].join(' ')).includes(query))return '';
+    count++;
+    return '<article class="box resourceCard"><h3 class="catalogTitle"><span>'+d.id+'</span>'+d.name+'</h3><p class="muted">'+d.model+'</p>'+resources(i)+'<div class="flex"><button class="bare" data-index="'+i+'" aria-label="View '+d.name+' specifications and buying details">Specs & buying details</button><small class="muted">'+dollars(amount(i))+' · Qty '+lines[i].q+'</small></div></article>'
+   }).join('');
+   return cards?'<section><h2 class="groupName">'+n+'</h2><div class="catalogGrid">'+cards+'</div></section>':''
+  }).join('');
+  el('catalogCount').textContent=count?count+' of '+data.length+' machines · Video labels show how closely each demonstration matches the proposed model.':'No matches. Try a shorter model name or clear the filters.';
+ }
+ el('lookup').oninput=filter;el('area').onchange=filter;el('videoFilter').onchange=filter;
+ el('clearFilters').onclick=()=>{for(const id of ['lookup','area','videoFilter'])el(id).value='';filter();el('lookup').focus()};
+ filter()
+}
+function show(i){
+ const d=data[i],m=media[d.id],l=lines[i],a=el('detail');
+ a.innerHTML='<div class="dialoghead flex"><div><small>'+groups.find(g=>g[0]===d.id[0])[1]+' · '+d.id+'</small><h2 id="machine">'+d.name+'</h2>'+d.model+'</div><button class="close" aria-label="Close" id="closeMachine">×</button></div>'+
+ '<div class="pad"><div class="flex"><b>'+l.q+' × '+dollars(l.p)+' = '+dollars(amount(i))+'</b>'+tag(i)+'</div><div class="specs">'+m.specs.split(' | ').map(s=>'<span>'+s+'</span>').join('')+'</div><p>'+d.why+'</p>'+resources(i,true)+
+ '<h3>How it works</h3><p>'+m.how+'</p><div class="flow"><div><b>Input</b>'+m.input+'</div><div><b>Output</b>'+m.output+'</div></div>'+
+ '<h3>Buying details</h3><p class="muted">Original '+d.kind.toLowerCase()+' price per unit · '+dollars(Math.round(d.cost*100))+'<br>'+d.basis+'</p><div class="tools">'+link(d.url,d.vendor+' · '+(d.id==='P1'?'Sales & specifications':'Supplier page'))+(d.ref?link(d.ref,'Price evidence'):'')+(d.id==='I1'?link(src.sales,'US sales'):'')+'</div>'+
+ [['What to request in writing',d.acceptance],['How FAU benefits',d.fau],['Capacity and limits',d.capacity],['Student assignment',d.student],['Review question',m.question]].map(([t,v])=>'<h3>'+t+'</h3><p>'+v+'</p>').join('')+
+ '<div class="detailEnd"><button class="solid" id="edit">Edit in budget</button><a class="link" href="#machine-'+d.id+'" target="_blank" rel="noopener">Open direct link</a></div></div>';
+ el('closeMachine').onclick=()=>a.close();
+ el('edit').onclick=()=>{a.close();go('budget');el('q'+i).focus()};
+ a.showModal();a.scrollTop=0
+}
+function go(t){
+ render(t);window.scrollTo(0,0);
+ if(location.hash!=='#'+t)history.pushState(null,'','#'+t)
+}
+function openRoute(){
+ const route=location.hash.slice(1);
+ const i=data.findIndex(d=>route==='machine-'+d.id);
+ if(el('detail').open)el('detail').close();
+ if(i>=0){render('catalog');show(i)}
+ else render(['catalog','budget','buy'].includes(route)?route:'lab')
+}
+window.addEventListener('hashchange',openRoute);
+el('detail').addEventListener('close',()=>{
+ if(!el('detail').open && location.hash.startsWith('#machine-'))history.replaceState(null,'','#catalog')
+});
 function budget(){
  el('view').innerHTML='<div class="flex section"><h2>Machine budget</h2><div class="tools"><select id="scenario" aria-label="Budget scenario"><option value="base">Recommended plan</option><option value="shared">Shared equipment</option><option value="auto">Automated bonder</option><option value="custom" disabled>Custom plan</option></select><button id="reset">Reset plan</button></div></div><p class="entry">Change quantities or unit prices to model quotes. Set a quantity to zero to exclude a line. Switching scenarios replaces edits. Export a CSV before leaving this page or reloading.</p><p id="scenarioNote" class="note"></p><div class="box scroll"><table><thead><tr><th>Machine & model</th><th>Price basis</th><th>Quantity</th><th>USD per unit</th><th>Line total</th></tr></thead><tbody>'+groups.map(([key,n])=>'<tr class="sub"><td colspan="4">'+n+'</td><td id="total'+key+'"></td></tr>'+data.map((d,i)=>d.id[0]!==key?'':'<tr><td><button class="bare" data-index="'+i+'">'+d.name+'</button><br><small>'+d.model+'</small></td><td id="b'+i+'"></td><td><input type="number" class="qty" aria-label="'+d.name+' quantity" min="0" max="99" step="1" id="q'+i+'" value="'+lines[i].q+'"></td><td><input type="number" aria-label="'+d.name+' price" min="0" max="10000000" step=".01" id="p'+i+'" value="'+(lines[i].p/100).toFixed(2)+'"></td><td id="a'+i+'"></td></tr>').join('')).join('')+'</tbody></table></div><div class="note" id="stress"></div><p>Delivery, installation, fixtures, ventilation, training, calibration, consumables and maintenance need separate estimates. Confirm the approved equipment allocation before treating any difference as available funds.</p>';
  el('scenario').value=scenario;
@@ -283,8 +580,8 @@ function update(){
 function render(t){
  tab=t;document.querySelectorAll('[data-tab]').forEach(b=>{b.classList.toggle('on',b.dataset.tab===t);b.setAttribute('aria-pressed',b.dataset.tab===t)});
  el('hero').hidden=t!=='lab';el('totals').style.marginTop=t==='lab'?'0':'25px';summary();
- if(t==='lab'){
- el('view').innerHTML='<div class="flex section"><div><h2>Equipment by category</h2><p class="muted">Select a machine for its purpose, student project and supplier.</p></div><input id="search" aria-label="Search machines" type="search" placeholder="Search machines or vendors"></div><div class="cards" id="cards"></div><div class="note"><b>Reading the prices</b> &nbsp; Listed prices come from supplier pages. Estimates use comparable purchases or market ranges. The plasma cleaner has a provisional allowance. All prices need written confirmation.</div><h2>Follow a sample through the lab</h2><div class="box pad" style="margin-top:14px"><p>Use a test carrier and pre-diced practice chips. Assign a sample ID and record an initial measurement. Compare two assembly routes below.</p><div class="tools"><button id="wire">Wire-bonded package</button><button id="flip">Multi-die package</button></div><div id="route"></div></div>';
+ if(t==='catalog'){catalogView()}else if(t==='lab'){
+ el('view').innerHTML='<div class="flex section"><div><h2>Equipment by category</h2><p class="muted">Select a machine for its data sheet, YouTube video and buying details.</p></div><input id="search" aria-label="Search machines" type="search" placeholder="Search machines or vendors"></div><div class="cards" id="cards"></div><div class="note"><b>Reading the prices</b> &nbsp; Listed prices come from supplier pages. Estimates use comparable purchases or market ranges. The plasma cleaner has a provisional allowance. All prices need written confirmation.</div><h2>Follow a sample through the lab</h2><div class="box pad" style="margin-top:14px"><p>Use a test carrier and pre-diced practice chips. Assign a sample ID and record an initial measurement. Compare two assembly routes below.</p><div class="tools"><button id="wire">Wire-bonded package</button><button id="flip">Multi-die package</button></div><div id="route"></div></div>';
  el('search').oninput=e=>catalog(e.target.value);catalog();
  function route(flip){
  el('wire').classList.toggle('solid',!flip);el('flip').classList.toggle('solid',flip);
@@ -294,11 +591,11 @@ function render(t){
  }else if(t==='budget')budget();
  else el('view').innerHTML='<div class="section"><h2>Purchasing plan</h2><p>Start with the die bonder, probe station and pull/shear tester. Their combined base estimate is $665,000.</p></div><div class="two"><section class="box pad"><h3>Confirm the scope</h3><p>Review the award budget, existing commitments and delivery requirements with the project lead, Sponsored Programs and '+link(src.buy,'FAU Procurement')+'. The published project period ends August 31, 2027.</p><h3>Check existing capacity</h3><p>The '+link(src.fab,'FAU Fab Lab')+' lists PCB milling, Manncorp placement and four electronics stations. Confirm access, compatibility and staff availability. Check other facilities for probing, cleaning and hidden-joint inspection.</p><h3>Define a common sample</h3><p>Provide the same drawing, die sizes, pad pitch, finishes and test limits to each bidder. Ask for proof on representative samples. Compare service, lead time and total installed cost.</p></section><section class="box pad"><h3>Request comparable written quotes</h3><p>Route requests through FAU. Ask Procurement which competition and approval rules apply. Candidate models describe the required capabilities and equivalent systems can be considered.</p><p>Request USD pricing per unit, quantity breaks, essential accessories, shipping to Boca Raton, installation, training, warranty, recurring fees, calibration, lead time and quote expiration.</p><h3>Plan acceptance</h3><p>Confirm utilities, ventilation, static control and safety review before ordering. Agree on acceptance tests, data exports and staff training. Record the equipment location and owner at handover.</p></section></div><div class="section"><h2>Supplier directory</h2></div><div class="box scroll"><table><thead><tr><th>Candidate</th><th>Supplier or sales contact</th><th>Original unit basis</th><th>Evidence</th></tr></thead><tbody>'+data.map((d,i)=>'<tr><td><button data-index="'+i+'" class="bare">'+d.model+'</button></td><td>'+link(d.url,d.vendor)+(d.id==='P1'?' · 714-978-1551':'')+'</td><td>'+dollars(Math.round(d.cost*100))+'</td><td>'+link(d.ref||d.url,d.kind==='Estimate'?'Benchmark':d.kind==='Listed'?'Listing':'Request quote')+'</td></tr>').join('')+'</tbody></table></div>';
 }
-document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.tab){render(b.dataset.tab);window.scrollTo(0,0)}if(b.dataset.index!==undefined)show(+b.dataset.index)});
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.tab){go(b.dataset.tab)}if(b.dataset.index!==undefined)show(+b.dataset.index)});
 el('export').onclick=()=>{
-const rows=[['Category','ID','Machine','Candidate','Supplier','Quantity','Unit USD','Line USD','Basis','Supplier link','Benchmark','Original unit USD','Original rationale','Learning outcome','FAU benefit','Acceptance check'],...data.map((d,i)=>[groups.find(g=>g[0]===d.id[0])[1],d.id,d.name,d.model,d.vendor,lines[i].q,(lines[i].p/100).toFixed(2),(amount(i)/100).toFixed(2),basis(i),d.url,d.ref,d.cost,d.basis,d.student,d.fau,d.acceptance]),...groups.map(([k,n])=>[n,'Subtotal','','','','','',(sum(k)/100).toFixed(2)]),['Total machines',scenario,'','','',units(),'',(sum()/100).toFixed(2)],['Award',src.award,'','','','','',award/100],['Unallocated / (overrun)','','','','','','',((award-sum())/100).toFixed(2)],['Planning only • 2026-12-16','Site work, installation and operations excluded.']];
+const rows=[['Category','ID','Machine','Candidate','Supplier','Quantity','Unit USD','Line USD','Basis','Supplier link','Benchmark','Original unit USD','Original rationale','Learning outcome','FAU benefit','Acceptance check','Machine sheet','Technical PDF','YouTube','Video match','Video channel'],...data.map((d,i)=>[groups.find(g=>g[0]===d.id[0])[1],d.id,d.name,d.model,d.vendor,lines[i].q,(lines[i].p/100).toFixed(2),(amount(i)/100).toFixed(2),basis(i),d.url,d.ref,d.cost,d.basis,d.student,d.fau,d.acceptance,'https://fau-semi-lab-planner.vercel.app/'+machinePDF(d),media[d.id].pdf,youtube(media[d.id]),media[d.id].match,media[d.id].channel]),...groups.map(([k,n])=>[n,'Subtotal','','','','','',(sum(k)/100).toFixed(2)]),['Total machines',scenario,'','','',units(),'',(sum()/100).toFixed(2)],['Award',src.award,'','','','','',award/100],['Unallocated / (overrun)','','','','','','',((award-sum())/100).toFixed(2)],['Planning only • 2026-12-16','Site work, installation and operations excluded.']];
  const csv=rows.map(row=>row.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(',')).join('\r\n');
  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\uFEFF'+csv],{type:'text/csv;charset=utf-8'}));a.download='FAU-equipment-'+scenario+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)
 };
-render('lab')
+openRoute()
 </script></body></html>
