@@ -1,0 +1,45 @@
+# FAU Semiconductor Lab · Phase 1 equipment proposal
+
+Independent planning tool for the [FAU Chip Design Hub](https://www.fau.edu/newsdesk/articles/federal-funding-announcement.php). The [NIST award](https://www.usaspending.gov/award/ASST_NON_60NANB26D120_013) lists $1,031,000 for September 1, 2026 through August 31, 2027. This project is a proposal for faculty review, with no institutional approval or supplier commitments implied.
+
+## Use the planner
+
+Download [index.html](./index.html) and open it in a browser. No dependencies or server are required. Select a machine to see the learning exercise, research use and acceptance checks. The **Budget** tab supports edits and scenario comparisons. Export the current plan as CSV before reloading or changing scenarios. Changes are local to the open page. Supplier links require an internet connection.
+
+## Machine budget
+
+The proposed plan includes 18 units across 11 equipment types. It assumes four pairs working on accessible samples, rotating through shared instruments under supervision. No wafer fabrication line is proposed. The [existing Fab Lab](https://www.fau.edu/engineering/resources/labs/fablab/) lists PCB milling and automated placement. Check access and sample compatibility before duplicating capacity.
+
+| Category | Amount |
+|---|---:|
+| Advanced packaging | $39,990.00 |
+| Heterogeneous integration | $458,045.21 |
+| Testing and reliability | $265,215.00 |
+| **Machine total** | **$763,250.21** |
+| Difference from award | $267,749.79 |
+
+## Sourcing worksheet
+
+Use the links for market research. Request written quotes and confirm the purchasing route with [FAU Procurement](https://www.fau.edu/administration/procurement/). Prices are in US dollars, reviewed December 16, 2026.
+
+| ID | Model | Supplier | Qty | Unit cost | Basis |
+|---|---|---|---:|---:|---|
+| P1 | West Bond 7476E | [West Bond](https://westbond.com/wp-content/uploads/2023/09/7476E-Specifications.pdf#page=1) | 1 | $28,000.00 | [Estimate](https://quantumlight.technology/equipment/wire-bonder) |
+| P2 | Harrick PDC-32G | [Harrick Plasma](https://harrickplasma.com/plasma-cleaners/basic-plasma-cleaner/) | 1 | $10,000.00 | Allowance |
+| P3 | Across International AT09-316L-UL | [Across International](https://www.acrossinternational.com/shop-product-by-categories/250c-ul-certified-0-9-cf-vacuum-oven-5-sided-heat-110v-60hz.html) | 1 | $1,990.00 | Listed |
+| I1 | Finetech FINEPLACER lambda 2 | [Finetech](https://finetech.de/products/fineplacer-lambda-2/) | 1 | $450,000.00 | [Estimate](https://www.procure.stateuniv.state.il.us/viewNotice.cfm?backCT=7&i=UIUC&p=1JNM24185142635) |
+| I2 | Nordson EFD Ultimus I • 7012584 | [TEquipment](https://www.tequipment.net/Nordson-EFD/7012584/Metered-Dispensers/?b=y&v=611091) | 1 | $4,377.25 | Listed |
+| I3 | AmScope SM-3T-144-5M3-B | [AmScope](https://amscope.com/products/sm-3t-144-5m3-b) | 4 | $916.99 | Listed |
+| T1 | Signatone S-1160 series | [Signatone](https://signatone.com/products/s-1160) | 1 | $125,000.00 | [Estimate](https://govtribe.com/award/federal-contract-award/purchase-order-1333nd26pnb680449) |
+| T2 | Keithley 2450 | [TEquipment](https://www.tequipment.net/Keithley/power-supplies/) | 4 | $8,100.00 | Listed |
+| T3 | Nordson DAGE 4000Plus | [Nordson](https://www.nordson.com/products/test-and-inspection-products/dage-4000plus-bondtester) | 1 | $90,000.00 | [Estimate](https://govtribe.com/award/federal-contract-award/purchase-order-1333nd26pnb030070) |
+| T4 | B&K Precision 891 | [TEquipment](https://www.tequipment.net/BK/891/LCR-Meters/?v=7388) | 2 | $2,035.00 | Listed |
+| T5 | TestEquity TE-107 | [TestEquity](https://www.testequity.com/product/16909-1-TE-107) | 1 | $13,745.00 | Listed |
+
+The listed lines total $60,250.21. The remaining $703,000 uses market benchmarks and a provisional $10,000 allowance for the plasma system. Configurations can differ materially. Separately price accessories, installation, delivery, training, site readiness, calibration, consumables and service. Reconcile all commitments against the approved budget.
+
+## Validation
+
+On the Budget tab, check the recommended total against the table above. Shared equipment excludes P2 and T1 and should total $628,250.21. The automated comparison uses a [different bonder contract](https://www.governmentcontracts.us/government-contracts/opportunity-details/44683868220900159.htm) and should total $956,360.21. Set I1 to two units in the recommended plan to verify an overrun of $182,250.21. Reset before exporting the original plan.
+
+The catalog, diagram and calculator are embedded in the HTML. Maintain the data array and update this summary when revising the planning basis.
