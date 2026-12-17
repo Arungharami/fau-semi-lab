@@ -14,7 +14,7 @@
   --emerald-600:#008F72; --emerald-700:#00745D; --emerald-400:#2CC4A0; --emerald-50:#E6F6F2;
   --cyan-500:#00B8D9; --cyan-300:#6ADCF0;
   --copper-500:#C98245; --copper-600:#A8672F; --copper-300:#E3AE7E;
-  --success:#087F5B; --warning:#B45309; --error:#C53030;
+  --success:#077552; --warning:#B45309; --error:#C53030;
 
   /* PCB rendering palette (used by 2D, blueprint and 3D views) */
   --pcb-substrate:#0B5E4C; --pcb-substrate-edge:#7FC3AE; --pcb-front:#E0896B; --pcb-back:#4FA8E8;
@@ -22,7 +22,7 @@
 
   /* Semantic (light) */
   --bg:#F7F9FC; --bg-sunken:#EEF2F7; --surface:#FFFFFF; --surface-2:#F9FBFD; --surface-raised:#FFFFFF;
-  --text:#101828; --text-2:#536173; --text-3:#6B7889; --text-inverse:#FFFFFF;
+  --text:#101828; --text-2:#536173; --text-3:#647184; --text-inverse:#FFFFFF;
   --border:#E2E8F0; --border-strong:#CBD5E1; --focus:#2563EB;
   --accent:var(--blue-600); --accent-hover:#1D4FD8; --accent-soft:var(--blue-50); --accent-text:#1D4ED8;
   --brand:var(--emerald-600); --brand-text:var(--emerald-700); --brand-soft:var(--emerald-50);
@@ -65,7 +65,7 @@
   --border:#1D3350; --border-strong:#2A4567; --focus:#6E9BF5;
   --accent:#4C82F2; --accent-hover:#6E9BF5; --accent-soft:#132B52; --accent-text:#8FB2FA;
   --brand:var(--emerald-400); --brand-text:#4AD3B1; --brand-soft:#0C2F2C;
-  --success-soft:#0D2A22; --warning-soft:#2E1F0B; --error-soft:#33151A;
+  --success:#5FD4A5; --error:#F28B8B; --warning:#F2B266; --success-soft:#0D2A22; --warning-soft:#2E1F0B; --error-soft:#33151A;
   --overlay:rgba(2,6,14,.66); --header-bg:rgba(7,17,31,.78);
   --shadow-2:0 1px 2px rgba(0,0,0,.3),0 4px 12px rgba(0,0,0,.25); --shadow-3:0 8px 32px rgba(0,0,0,.45);
   color-scheme:dark;
@@ -77,7 +77,7 @@
     --border:#1D3350; --border-strong:#2A4567; --focus:#6E9BF5;
     --accent:#4C82F2; --accent-hover:#6E9BF5; --accent-soft:#132B52; --accent-text:#8FB2FA;
     --brand:var(--emerald-400); --brand-text:#4AD3B1; --brand-soft:#0C2F2C;
-    --success-soft:#0D2A22; --warning-soft:#2E1F0B; --error-soft:#33151A;
+    --success:#5FD4A5; --error:#F28B8B; --warning:#F2B266; --success-soft:#0D2A22; --warning-soft:#2E1F0B; --error-soft:#33151A;
     --overlay:rgba(2,6,14,.66); --header-bg:rgba(7,17,31,.78);
     --shadow-2:0 1px 2px rgba(0,0,0,.3),0 4px 12px rgba(0,0,0,.25); --shadow-3:0 8px 32px rgba(0,0,0,.45);
     color-scheme:dark;
