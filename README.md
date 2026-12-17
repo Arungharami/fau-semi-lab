@@ -4,7 +4,15 @@ Independent planning tool for the [FAU Chip Design Hub](https://www.fau.edu/news
 
 ## Use the planner
 
-Open the [live catalog](https://fau-semi-lab-planner.vercel.app/#catalog) or download this repository and open [index.html](./index.html) with style.css and the assets, catalogs and photos directories beside it. No dependencies or server are required. Select a machine to see the learning exercise, research use and acceptance checks. The **Budget** tab supports edits and scenario comparisons. Export the current plan as CSV before reloading or changing scenarios. Changes are local to the open page. Supplier links require an internet connection.
+Open the [live catalog](https://fau-semi-lab-planner.vercel.app/#catalog) or download this repository and open [index.html](./index.html) with the bundled CSS, JS, assets, catalogs, photos and pcb directories beside it. No dependencies or server are required. Select a machine to see the learning exercise, research use and acceptance checks. The **Budget** tab supports edits and scenario comparisons. Export the current plan as CSV before reloading or changing scenarios. Changes are local to the open page. Supplier links require an internet connection.
+
+## 3D room
+
+Open the [room viewer](https://fau-semi-lab-planner.vercel.app/#room) to rotate the cutaway, switch to a north-up plan or explore each of the 18 proposed units. The two central islands support repeated student exercises in microscopy and electrical measurement. Shared stations line the perimeter. The automatic tour illustrates the types of records students might collect. No physical machine connections or live sensor readings are included.
+
+The room assumes 12 × 10 m. Room sizes, access, cabinet and utility locations and simplified equipment geometry are conceptual. Confirm the actual survey, vendor specifications, service access and facility requirements before installation. The room uses the proposed baseline independent of budget edits. Layout edits and three manual checks per unit are stored in browser local storage when available. A resize clears the placement and utility checks. A swap clears those checks for the two affected stations.
+
+Use **Setup CSV** for locations measured east from the west wall and south from the north wall, vendor requests and planning checks. **3D model** exports a binary glTF with the current configuration in metres, Y up, with separately named unit meshes. The default still was rendered in Blender from the same scene. Rotation and edits render locally with WebGL or the Canvas fallback. Run `node scripts/room-test.cjs` for model, interaction and download checks.
 
 ## Photo guide
 

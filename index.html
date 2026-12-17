@@ -1,8 +1,9 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Explore 11 machines proposed for the FAU Chip Design Hub. See equipment photos, student projects, specifications, videos and the Phase 1 budget."><title>FAU Semiconductor Lab | Equipment Planner</title>
+<meta name="description" content="Explore 11 machines proposed for the FAU Chip Design Hub. Tour the 3D lab room and see equipment photos, student projects, specifications, videos and the Phase 1 budget."><title>FAU Semiconductor Lab | Equipment Planner</title>
 <link rel="preload" as="font" href="assets/700Bold.woff" type="font/woff" crossorigin>
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="room.css">
 </head>
 <body>
 <header>
@@ -11,7 +12,7 @@
    <svg viewBox="0 0 44 44" fill="none" aria-hidden="true"><rect width="44" height="44" rx="13" fill="#09284c"/><path d="M7 26 22 34 37 26M7 21l15 8 15-8" stroke="#4ee2d8" stroke-linejoin="round" stroke-width="2.4"/><path d="m7 16 15-8 15 8-15 8Z" fill="#efffff"/><path d="m16 16 6-3.2 6 3.2-6 3.2Z" fill="#137797"/></svg>
    <span>Chip Design Hub<small>Florida Atlantic University</small></span>
   </a>
-  <nav aria-label="Main navigation"><button data-tab="lab">Virtual lab</button><button data-tab="catalog">Catalog</button><button data-tab="budget">Budget</button><button data-tab="buy">Purchasing</button></nav>
+  <nav aria-label="Main navigation"><button data-tab="lab">Virtual lab</button><button data-tab="room">3D room</button><button data-tab="catalog">Catalog</button><button data-tab="budget">Budget</button><button data-tab="buy">Purchasing</button></nav>
   <button class="export" id="export"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Export CSV</button>
  </div>
 </header>
@@ -23,6 +24,7 @@
    <h1>Semiconductor Lab</h1>
    <p>Explore how FAU students could assemble, connect and test microchips with 11 types of lab equipment.</p>
    <div class="heroActions">
+    <button data-tab="room"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5m-9 5v10"/></svg>Open 3D room</button>
     <button id="follow"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path fill="currentColor" stroke="none" d="m10 7.8 6.2 4.2-6.2 4.2z"/></svg>Explore workflow</button>
     <a class="quickPDF" href="catalogs/FAU-Machine-Catalog.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h9l5 5v13H5zM14 3v6h5M9 13h6m-6 4h5"/></svg>Catalog PDF</a>
     <a class="quickPDF" href="/pcb/">PCB Studio →</a>
@@ -34,6 +36,9 @@
  <footer><p>Equipment proposal for faculty review · December 16, 2026 · USD</p><p id="sources"></p></footer>
 </main>
 <dialog id="detail" aria-labelledby="machine"></dialog>
+<script src="room-model.js"></script>
+<script src="room-view.js"></script>
+<script src="room.js"></script>
 <script>
 const {data,src}={
   "data": [
@@ -559,7 +564,7 @@ function openRoute(){
  const i=data.findIndex(d=>route==='machine-'+d.id);
  if(el('detail').open)el('detail').close();
  if(i>=0){render('catalog');show(i)}
- else render(['catalog','budget','buy'].includes(route)?route:'lab')
+ else render(['room','catalog','budget','buy'].includes(route)?route:'lab')
 }
 window.addEventListener('hashchange',openRoute);
 el('detail').addEventListener('close',()=>{
@@ -591,10 +596,12 @@ function update(){
  const test=Math.round(sum()*1.10),r=award-test;
  el('stress').innerHTML='<b>What if setup adds 10%?</b> A hypothetical total of '+dollars(test)+' would be <b class="'+(r<0?'bad':'good')+'">'+dollars(Math.abs(r))+(r<0?' above':' below')+'</b> the award. This sensitivity test is excluded from machine totals.'
 }
+let leaveRoom;
 function render(t){
+ leaveRoom?.();leaveRoom=null;
  tab=t;document.querySelectorAll('[data-tab]').forEach(b=>{b.classList.toggle('on',b.dataset.tab===t);b.setAttribute('aria-pressed',b.dataset.tab===t)});
  el('hero').hidden=t!=='lab';el('view').dataset.view=t;
- if(t==='catalog'){catalogView()}else if(t==='lab'){
+ if(t==='room'){leaveRoom=window.startRoom(el('view'),data,media,photographs)}else if(t==='catalog'){catalogView()}else if(t==='lab'){
  el('view').innerHTML=homeView()+'<div class="note"><b>Reading the prices</b> &nbsp; Listed prices come from supplier pages. Estimates use comparable purchases or market ranges. The plasma cleaner uses a provisional allowance. Confirm prices with suppliers.</div><h2 id="walkthrough" tabindex="-1">Follow a chip through the lab</h2><div class="box pad workflow"><p>A die is a single chip cut from a wafer. A carrier is the base that holds it and connects it to other components. Pick a route and select any machine to see what goes in and what students measure.</p><div class="tools"><button id="wire">Wire-bonded package</button><button id="flip">Multi-die package</button></div><div id="route"></div></div>';
  const refresh=()=>catalog(el('search').value);
  el('search').oninput=refresh;
