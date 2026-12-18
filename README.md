@@ -6,6 +6,10 @@ Independent planning tool for the [FAU Chip Design Hub](https://www.fau.edu/news
 
 Open the [live catalog](https://fau-semi-lab-planner.vercel.app/#catalog) or download this repository and open [index.html](./index.html) with the bundled CSS, JS, assets, catalogs, photos and pcb directories beside it. No dependencies or server are required. Select a machine to see the learning exercise, research use and acceptance checks. The **Budget** tab supports edits and scenario comparisons. Export the current plan as CSV before reloading or changing scenarios. Changes are local to the open page. Supplier links require an internet connection.
 
+## PCB Design Hub
+
+The [PCB Design Hub](https://pcb-design-hub.vercel.app/) in `pcb/` is a separate Vercel project. It offers 44 KiCad board designs with layout, vector schematic, blueprint and three.js 3D views, plus a concept editor, a learning path, a Machine Lab and a personal workspace. It uses ES modules and root-absolute paths, so serve the repository root with any static server (for example `python -m http.server`) and open `/pcb/`. Project Lead & Faculty Advisor: Dr. María Mercedes Larrondo-Petrie. Research & Development: Arun Kumar Gharami. Design, QA and maintenance notes are in [docs/PCB-STUDIO-PROGRESS.md](docs/PCB-STUDIO-PROGRESS.md).
+
 ## 3D room
 
 Open the [room viewer](https://fau-semi-lab-planner.vercel.app/#room) to rotate the cutaway, switch to a north-up plan or explore each of the 18 proposed units. The two central islands support repeated student exercises in microscopy and electrical measurement. Shared stations line the perimeter. The automatic tour illustrates the types of records students might collect. No physical machine connections or live sensor readings are included.
